@@ -1,0 +1,136 @@
+{
+  "out": [
+    {
+      "label": "os-live",
+      "data": {
+        "head": "GitHub 实时检索 · AI 匹配",
+        "repos": [
+          {
+            "name": "firstcontributions/first-contributions",
+            "stars": "★ 52.0k",
+            "lang": null,
+            "reason": 74,
+            "step": 56,
+            "link": true
+          },
+          {
+            "name": "facebook/react",
+            "stars": "★ 240.0k",
+            "lang": "JavaScript",
+            "reason": 65,
+            "step": 53,
+            "link": true
+          },
+          {
+            "name": "vitejs/vite",
+            "stars": "★ 78.0k",
+            "lang": "TypeScript",
+            "reason": 49,
+            "step": 53,
+            "link": true
+          }
+        ],
+        "demoChip": false,
+        "demoBanner": false
+      }
+    },
+    {
+      "label": "os-error-first",
+      "data": {
+        "message": "无法连接 GitHub 搜索：fetch failed",
+        "retry": true,
+        "repos": 0,
+        "demoChip": false
+      }
+    },
+    {
+      "label": "os-error-retry",
+      "data": {
+        "message": "无法连接 GitHub 搜索：fetch failed",
+        "repos": 0,
+        "demoChip": false,
+        "demoBanner": false
+      }
+    },
+    {
+      "label": "os-demo",
+      "data": {
+        "head": "精选开源清单 · 演示",
+        "repos": 3,
+        "demoChip": "演示结果 · 非实时生成",
+        "demoBanner": "演示结果 · 非实时生成（开源项目推荐）· 次数恢复或配置接口后自动切回实时"
+      }
+    },
+    {
+      "label": "qa-reveal",
+      "data": {
+        "summary": "查看完整标准回答",
+        "model": 205,
+        "modelHead": "标准回答",
+        "points": 89,
+        "pointsHead": "作答要点"
+      }
+    },
+    {
+      "label": "mock-verified",
+      "data": {
+        "verified": true
+      }
+    },
+    {
+      "label": "mock-grades",
+      "data": [
+        {
+          "score": "82",
+          "feedback": 54,
+          "reveal": {
+            "model": 205,
+            "points": 89
+          },
+          "gateDuringGrade": false
+        },
+        {
+          "score": "82",
+          "feedback": 54,
+          "gateDuringGrade": false
+        },
+        {
+          "score": "82",
+          "feedback": 54,
+          "gateDuringGrade": false
+        },
+        {
+          "score": "82",
+          "feedback": 54,
+          "gateDuringGrade": false
+        },
+        {
+          "score": "82",
+          "feedback": 54,
+          "gateDuringGrade": false
+        }
+      ]
+    },
+    {
+      "label": "mock-result",
+      "data": {
+        "average": "82",
+        "reviews": 5,
+        "reveals": 5
+      }
+    },
+    {
+      "label": "history-reveal",
+      "data": {
+        "meta": "前端实习 · 秋招版 · 11/15 14:48",
+        "model": 205,
+        "points": 89
+      }
+    }
+  ],
+  "errors": [
+    "console: Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "console: Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "console: Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  ]
+}

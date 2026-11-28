@@ -1,0 +1,111 @@
+{
+  "results": [
+    {
+      "label": "import-card",
+      "data": {
+        "supportsBackdrop": true,
+        "backgroundImage": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "aspectRatioSupported": true
+      }
+    },
+    {
+      "label": "switch-thumbs",
+      "data": [
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 277,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true,
+          "pw": 196,
+          "ph": 554,
+          "skeleton": false
+        }
+      ]
+    },
+    {
+      "label": "features-glass",
+      "data": {
+        "animatedGlass": 3,
+        "supportsHas": true
+      }
+    },
+    {
+      "label": "console-errors",
+      "data": []
+    }
+  ],
+  "errors": []
+}

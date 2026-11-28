@@ -1,0 +1,433 @@
+{
+  "edit-initial": {
+    "paperClass": "resume-paper resume-page layout-classic tone-plain density-normal name-sm is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "summary",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "items": [
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "preview-standard": {
+    "paperClass": "resume-paper resume-page layout-classic tone-plain density-normal name-sm is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "summary",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "items": [
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "preview-compact": {
+    "paperClass": "resume-paper resume-page layout-classic tone-plain density-compact name-sm is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "summary",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "preview-standard-again": {
+    "paperClass": "resume-paper resume-page layout-classic tone-plain density-normal name-sm is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "summary",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "items": [
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "persist": {
+    "stored": "compact",
+    "paper": true
+  },
+  "sidebar-compact": {
+    "paperClass": "resume-paper resume-page layout-sidebar tone-plain density-compact head-sm en-none name-md is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "identity",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "sidebar-standard": {
+    "paperClass": "resume-paper resume-page layout-sidebar tone-plain density-normal head-sm en-none name-md is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "identity",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "items": [
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "banner-compact": {
+    "paperClass": "resume-paper resume-page layout-banner-split tone-dark density-compact banner-strip en-right name-md is-editable",
+    "pages": [
+      {
+        "page": 1,
+        "items": [
+          {
+            "flow": "header",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "int-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "pro-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "identity",
+            "id": "",
+            "part": "",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "edu-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          },
+          {
+            "flow": "module",
+            "id": "ski-1",
+            "part": "all",
+            "stub": false,
+            "continued": false,
+            "resumed": false
+          }
+        ]
+      }
+    ]
+  },
+  "miniFontSize": "6px"
+}

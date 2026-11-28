@@ -1,0 +1,46 @@
+# ---------- 依赖 ----------
+node_modules/
+dev/uitest/node_modules/
+
+# ---------- 构建产物 ----------
+dist/
+dist-ssr/
+site-functions/
+*.tsbuildinfo
+
+# ---------- 本地环境 ----------
+*.local
+.env.local
+.env.*.local
+
+# ---------- 运行时状态 ----------
+server/usage.json
+
+# ---------- 日志 ----------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ---------- QA 截图 / PDF 产物（回归脚本保留，产物不入库） ----------
+dev/**/*.png
+dev/**/*.jpg
+dev/**/*.jpeg
+dev/**/*.pdf
+dev/shots/
+dev/tpl-bg/
+dev/fixtures/
+dev/pdfcheck/
+dev/**/__pycache__/
+
+# ---------- Qoder Sites 部署元数据 ----------
+*.qoder.site
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.sw?

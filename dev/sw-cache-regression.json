@@ -1,0 +1,42 @@
+{
+  "results": [
+    {
+      "label": "sw-first-load",
+      "data": {
+        "cacheKeys": [
+          "resumecraft-v3"
+        ],
+        "hasV3": true,
+        "hasV2": false,
+        "scope": "http://127.0.0.1:4174/",
+        "jsRef": "assets/index-C6a_21JA.js"
+      }
+    },
+    {
+      "label": "poison-seeded",
+      "data": {
+        "poisoned": true
+      }
+    },
+    {
+      "label": "reload-after-poison",
+      "data": {
+        "rootHasApp": true,
+        "navRendered": true,
+        "brokenScriptFetched": false
+      }
+    },
+    {
+      "label": "cache-refreshed-good",
+      "data": {
+        "present": true,
+        "referencesRealBuild": true
+      }
+    },
+    {
+      "label": "console-errors",
+      "data": []
+    }
+  ],
+  "errors": []
+}

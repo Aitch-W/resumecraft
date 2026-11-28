@@ -1,0 +1,85 @@
+[
+  {
+    "label": "discover-thumbs",
+    "data": {
+      "count": 4,
+      "bad": 0,
+      "layouts": [
+        "layout-classic",
+        "layout-classic-left"
+      ],
+      "sidebarCards": 0,
+      "bannerCards": 0
+    }
+  },
+  {
+    "label": "discover-badges",
+    "data": {
+      "numbers": 4,
+      "added": 1,
+      "addButtons": 4
+    }
+  },
+  {
+    "label": "discover-add",
+    "data": {
+      "addedName": "模板 002",
+      "toast": "已添加「模板 002」，新建简历或切换模板时可选",
+      "badge": true
+    }
+  },
+  {
+    "label": "discover-filter",
+    "data": {
+      "count": 1,
+      "allOk": true
+    }
+  },
+  {
+    "label": "create-thumbs",
+    "data": {
+      "grid": 11,
+      "gridBad": 0,
+      "bar": {
+        "w": 34,
+        "h": 48,
+        "ratio": 0.707,
+        "hasPage": true,
+        "layout": "layout-classic",
+        "sidebar": false,
+        "banner": false,
+        "footVisible": false,
+        "pageFills": true,
+        "transformed": true,
+        "clippedOverflow": true
+      }
+    }
+  },
+  {
+    "label": "create-select",
+    "data": {
+      "picked": "模板 002",
+      "barName": "模板 002",
+      "match": true
+    }
+  },
+  {
+    "label": "picker-thumbs",
+    "data": {
+      "count": 11,
+      "bad": 0,
+      "current": "使用中"
+    }
+  },
+  {
+    "label": "picker-switch",
+    "data": {
+      "switched": "模板 002",
+      "canvasLayout": "layout-classic"
+    }
+  },
+  {
+    "label": "console-errors",
+    "data": []
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "name": "resumecraft",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.mjs",
+    "server:dev": "node server/index.mjs --dev",
+    "mock": "node server/mock-upstream.mjs",
+    "build": "tsc -b && vite build",
+    "build:function": "node scripts/build-site-function.mjs",
+    "build:sites": "tsc -b && vite build --mode sites && node scripts/build-site-function.mjs",
+    "test:function": "node scripts/build-site-function.mjs && node dev/function-local.mjs",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "antd-mobile": "^5.43.0",
+    "antd-mobile-icons": "^0.3.0",
+    "jspdf": "^4.2.1",
+    "modern-screenshot": "^4.7.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.5",
+    "tslib": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.90.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  }
+}

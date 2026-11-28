@@ -1,0 +1,3128 @@
+{
+ "1": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "自我评价/Profile",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "赵雨桐/YutongZhao",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 448,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "2": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "自我评价/Profile",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "李思远",
+    "sz": 50,
+    "color": null,
+    "x": 20,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 448,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "3": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "自我评价/Profile",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "林语嫣/YuyanLin",
+    "sz": 25,
+    "color": null,
+    "x": 173,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 29,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "4": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "自我评价/Profile",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "周子涵",
+    "sz": 50,
+    "color": null,
+    "x": 173,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 29,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "5": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "顾欣然/XinranGu",
+    "sz": 30,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 448,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "6": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "Yuxuan Chen",
+    "sz": 50,
+    "color": null,
+    "x": 20,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 448,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "7": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "沈若曦/RuoxiShen",
+    "sz": 30,
+    "color": null,
+    "x": 182,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "8": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "Ziang Lu",
+    "sz": 50,
+    "color": null,
+    "x": 172,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 119,
+    "h": 119
+   }
+  ]
+ },
+ "9": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "EFEFEF",
+   "h": 148.0
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "苏晚晴/WanqingSu",
+    "sz": 25,
+    "color": null,
+    "x": 150,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 99,
+    "h": 99
+   }
+  ]
+ },
+ "10": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "EFEFEF",
+   "h": 148.0
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "江慕白/会计助理/审计助理",
+    "sz": 45,
+    "color": null,
+    "x": 173,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 29,
+    "y": 26,
+    "w": 99,
+    "h": 99
+   }
+  ]
+ },
+ "11": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "383535",
+   "h": 159.7
+  },
+  "strip": {
+   "fill": "EFEFEF",
+   "h": 28.7
+  },
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 28.7,
+    "relW": 1.0
+   }
+  ],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "我的荣誉",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "林芷柔/财务分析",
+    "sz": 25,
+    "color": "FFFFFF",
+    "x": 167,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 113,
+    "h": 113
+   }
+  ]
+ },
+ "12": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 28.7,
+    "relW": 1.0
+   }
+  ],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "我的荣誉",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "周逸晨/预算管理",
+    "sz": 25,
+    "color": null,
+    "x": 167,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 29,
+    "y": 26,
+    "w": 113,
+    "h": 113
+   }
+  ]
+ },
+ "13": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "E6EEF5",
+   "h": 148.0
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "孟书瑶/ShuyaoMeng",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 467,
+    "y": 26,
+    "w": 99,
+    "h": 99
+   }
+  ]
+ },
+ "14": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "E6EEF5",
+   "h": 148.0
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "许浩然/商务拓展",
+    "sz": 45,
+    "color": null,
+    "x": 20,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 467,
+    "y": 26,
+    "w": 99,
+    "h": 99
+   }
+  ]
+ },
+ "15": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "383535",
+   "h": 157.9
+  },
+  "strip": {
+   "fill": "EFEFEF",
+   "h": 28.7
+  },
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 28.7,
+    "relW": 1.0
+   }
+  ],
+  "sections": [
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "技能",
+    "sz": 15,
+    "color": null,
+    "x": 359,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 15,
+    "color": null,
+    "x": 359,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   }
+  ],
+  "names": [],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 454,
+    "y": 26,
+    "w": 113,
+    "h": 113
+   }
+  ]
+ },
+ "16": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 28.7,
+    "relW": 1.0
+   }
+  ],
+  "sections": [
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "技能",
+    "sz": 15,
+    "color": null,
+    "x": 359,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 15,
+    "color": null,
+    "x": 359,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   }
+  ],
+  "names": [
+   {
+    "text": "顾云深/YunshenGu",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 454,
+    "y": 26,
+    "w": 113,
+    "h": 113
+   }
+  ]
+ },
+ "17": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   }
+  ],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   }
+  ],
+  "names": [
+   {
+    "text": "Yuan Lin",
+    "sz": 44,
+    "color": null,
+    "x": 20,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "18": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   }
+  ],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   }
+  ],
+  "names": [
+   {
+    "text": "程子昂",
+    "sz": 42,
+    "color": null,
+    "x": 20,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 461,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "19": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   }
+  ],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   }
+  ],
+  "names": [
+   {
+    "text": "Nianan Su",
+    "sz": 44,
+    "color": null,
+    "x": 173,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "20": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   }
+  ],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 12
+   }
+  ],
+  "names": [
+   {
+    "text": "沈知行",
+    "sz": 42,
+    "color": null,
+    "x": 173,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "21": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "自我评价",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "我的技能",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "许清辞/QingciXu",
+    "sz": 25,
+    "color": null,
+    "x": 167,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "22": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "自我评价",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "我的技能",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "陆时安/ShianLu",
+    "sz": 25,
+    "color": null,
+    "x": 167,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 105,
+    "h": 105
+   }
+  ]
+ },
+ "23": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "我的技能",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "周若溪/RuoxiZhou",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "24": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "我的技能",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 26,
+    "w": 105,
+    "h": 105
+   }
+  ]
+ },
+ "25": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "林清怡",
+    "sz": 25,
+    "color": null,
+    "x": 195,
+    "algn": null
+   },
+   {
+    "text": "QingyiLin",
+    "sz": 20,
+    "color": null,
+    "x": 195,
+    "algn": "just"
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "26": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "沈子骞",
+    "sz": 25,
+    "color": null,
+    "x": 195,
+    "algn": null
+   },
+   {
+    "text": "ZiqianShen",
+    "sz": 20,
+    "color": null,
+    "x": 195,
+    "algn": "just"
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 105,
+    "h": 105
+   }
+  ]
+ },
+ "27": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "温书瑶",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   },
+   {
+    "text": "ShuyaoWen",
+    "sz": 20,
+    "color": null,
+    "x": 29,
+    "algn": "just"
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 0,
+    "w": 105,
+    "h": 147
+   }
+  ]
+ },
+ "28": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "实习经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "蒋云舟",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   },
+   {
+    "text": "YunzhouJiang",
+    "sz": 20,
+    "color": null,
+    "x": 29,
+    "algn": "just"
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 26,
+    "w": 105,
+    "h": 105
+   }
+  ]
+ },
+ "29": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "EFEFEF",
+   "h": 257.6
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 139,
+    "h": 139
+   }
+  ]
+ },
+ "30": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "EFEFEF",
+   "h": 257.6
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 29,
+    "y": 26,
+    "w": 139,
+    "h": 139
+   }
+  ]
+ },
+ "31": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "傅清禾/QingheFu",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 428,
+    "y": 26,
+    "w": 139,
+    "h": 139
+   }
+  ]
+ },
+ "32": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "荣誉与奖项",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 428,
+    "y": 26,
+    "w": 139,
+    "h": 139
+   }
+  ]
+ },
+ "33": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "白晓露",
+    "sz": 35,
+    "color": null,
+    "x": 212,
+    "algn": null
+   },
+   {
+    "text": "XiaoluBai",
+    "sz": 20,
+    "color": null,
+    "x": 212,
+    "algn": "just"
+   }
+  ],
+  "accent1": "003591",
+  "side": [
+   {
+    "fill": "EFEFEF",
+    "x": 0,
+    "w": 184,
+    "h": 841
+   }
+  ],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 28,
+    "y": 26,
+    "w": 127,
+    "h": 127
+   }
+  ]
+ },
+ "34": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "工作经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "陆杭之",
+    "sz": 35,
+    "color": null,
+    "x": 212,
+    "algn": null
+   },
+   {
+    "text": "HangzhiLu",
+    "sz": 20,
+    "color": null,
+    "x": 212,
+    "algn": "just"
+   }
+  ],
+  "accent1": "003591",
+  "side": [
+   {
+    "fill": "EFEFEF",
+    "x": 0,
+    "w": 184,
+    "h": 841
+   }
+  ],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 28,
+    "y": 26,
+    "w": 127,
+    "h": 127
+   }
+  ]
+ },
+ "35": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "DDE7F3",
+   "h": 225.3
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能与证书",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "沈清澜",
+    "sz": 40,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 443,
+    "y": 26,
+    "w": 123,
+    "h": 173
+   }
+  ]
+ },
+ "36": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "DDE7F3",
+   "h": 225.3
+  },
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能与证书",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "陆景行",
+    "sz": 40,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 443,
+    "y": 51,
+    "w": 123,
+    "h": 123
+   }
+  ]
+ },
+ "37": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "EFEFEF",
+   "h": 225.3
+  },
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   }
+  ],
+  "sections": [
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "顾清瑶",
+    "sz": 40,
+    "color": null,
+    "x": 201,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 123,
+    "h": 173
+   }
+  ]
+ },
+ "38": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": {
+   "fill": "EFEFEF",
+   "h": 225.3
+  },
+  "strip": null,
+  "bands": [
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   },
+   {
+    "fill": "EFEFEF",
+    "h": 14.5,
+    "relW": 0.9
+   }
+  ],
+  "sections": [
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "江砚舟",
+    "sz": 40,
+    "color": null,
+    "x": 201,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 51,
+    "w": 123,
+    "h": 123
+   }
+  ]
+ },
+ "39": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "教育经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "自我评价",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "温若溪",
+    "sz": 40,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 444,
+    "y": 26,
+    "w": 123,
+    "h": 123
+   }
+  ]
+ },
+ "40": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "教育经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "自我评价",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "沈书白",
+    "sz": 40,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 444,
+    "y": 26,
+    "w": 123,
+    "h": 123
+   }
+  ]
+ },
+ "41": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "教育经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "自我评价",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "季云舒/YunshuJi",
+    "sz": 40,
+    "color": null,
+    "x": 201,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 123,
+    "h": 123
+   }
+  ]
+ },
+ "42": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "校园经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "工作经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "教育经历",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "自我评价",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   }
+  ],
+  "names": [
+   {
+    "text": "戚怀瑾/HuaijinQi",
+    "sz": 40,
+    "color": null,
+    "x": 201,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "ellipse",
+    "x": 29,
+    "y": 26,
+    "w": 123,
+    "h": 123
+   }
+  ]
+ },
+ "43": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "项目经历/Projects",
+    "sz": 15,
+    "color": null,
+    "x": 218,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "获奖经历/Awards",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "苏听澜/TinglanSu",
+    "sz": 25,
+    "color": null,
+    "x": 218,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [
+   {
+    "fill": "EFEFEF",
+    "x": 0,
+    "w": 192,
+    "h": 842
+   }
+  ],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 135,
+    "h": 135
+   }
+  ]
+ },
+ "44": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "项目经历/Projects",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "技能/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 432,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "获奖经历/Awards",
+    "sz": 15,
+    "color": null,
+    "x": 432,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "顾言之/YanzhiGu",
+    "sz": 25,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [
+   {
+    "fill": "EFEFEF",
+    "x": 403,
+    "w": 192,
+    "h": 842
+   }
+  ],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 432,
+    "y": 26,
+    "w": 135,
+    "h": 135
+   }
+  ]
+ },
+ "45": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "获奖经历/Awards",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "宋时予/ShiyuSong",
+    "sz": 36,
+    "color": null,
+    "x": 212,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [
+   {
+    "fill": "EFEFEF",
+    "x": 0,
+    "w": 192,
+    "h": 842
+   }
+  ],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 135,
+    "h": 190
+   }
+  ]
+ },
+ "46": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "技能/Skills",
+    "sz": 15,
+    "color": null,
+    "x": 432,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   },
+   {
+    "text": "获奖经历/Awards",
+    "sz": 15,
+    "color": null,
+    "x": 432,
+    "algn": null,
+    "en": "inline",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "陆修远/XiuyuanLu",
+    "sz": 36,
+    "color": null,
+    "x": 23,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [
+   {
+    "fill": "EFEFEF",
+    "x": 403,
+    "w": 192,
+    "h": 842
+   }
+  ],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 432,
+    "y": 26,
+    "w": 135,
+    "h": 190
+   }
+  ]
+ },
+ "47": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "实习经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "校园经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "苏棠月/TangyueSu",
+    "sz": 25,
+    "color": null,
+    "x": 165,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 26,
+    "w": 105,
+    "h": 105
+   }
+  ]
+ },
+ "48": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "实习经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "教育背景",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "项目经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "right",
+    "enSz": 10
+   },
+   {
+    "text": "校园经历",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "技能与证书",
+    "sz": 12,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 29,
+    "y": 0,
+    "w": 105,
+    "h": 148
+   }
+  ]
+ },
+ "49": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园活动和社会实践",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "顾晚晴",
+    "sz": 32,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 26,
+    "w": 105,
+    "h": 105
+   }
+  ]
+ },
+ "50": {
+  "pageW": 595,
+  "pageH": 841,
+  "banner": null,
+  "strip": null,
+  "bands": [],
+  "sections": [
+   {
+    "text": "教育背景",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   },
+   {
+    "text": "校园活动和社会实践",
+    "sz": 15,
+    "color": null,
+    "x": 29,
+    "algn": null,
+    "en": "none",
+    "enSz": null
+   }
+  ],
+  "names": [
+   {
+    "text": "江时安",
+    "sz": 32,
+    "color": null,
+    "x": 29,
+    "algn": null
+   }
+  ],
+  "accent1": "003591",
+  "side": [],
+  "photos": [
+   {
+    "geom": "rect",
+    "x": 462,
+    "y": 0,
+    "w": 105,
+    "h": 148
+   }
+  ]
+ }
+}

@@ -1,0 +1,375 @@
+{
+  "results": [
+    {
+      "label": "home-skeleton-first",
+      "data": {
+        "seen": true
+      }
+    },
+    {
+      "label": "home-thumbs",
+      "data": {
+        "count": 3,
+        "bad": 0,
+        "sizes": [
+          "194x274",
+          "194x274",
+          "194x274"
+        ]
+      }
+    },
+    {
+      "label": "home-card-glass",
+      "data": [
+        {
+          "glass": true,
+          "light": true,
+          "before": true
+        },
+        {
+          "glass": true,
+          "light": true,
+          "before": true
+        },
+        {
+          "glass": true,
+          "light": true,
+          "before": true
+        }
+      ]
+    },
+    {
+      "label": "home-create-hero-glass",
+      "data": {
+        "glass": true,
+        "variant": "dark",
+        "isolation": "isolate",
+        "overflow": "hidden",
+        "backdrop": "blur(10px) saturate(1.4)",
+        "base": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+        "beforeGlow": true,
+        "beforeBlur": "blur(60px)",
+        "beforeAnim": "glass-drift",
+        "afterGrain": true,
+        "afterShadow": "rgba(64, 145, 108, 0.45) 0px 0px 100px 0px inset, rgba(255, 255, 255, 0.32) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset",
+        "afterPointer": true,
+        "hitInside": true
+      }
+    },
+    {
+      "label": "home-hint-hover",
+      "data": {
+        "opacity": "1"
+      }
+    },
+    {
+      "label": "home-menu",
+      "data": {
+        "sheetVisible": true
+      }
+    },
+    {
+      "label": "home-dblclick",
+      "data": {
+        "url": "http://127.0.0.1:4174/#/editor/sample-frontend",
+        "ok": true
+      }
+    },
+    {
+      "label": "create-glass",
+      "data": {
+        "primary": {
+          "glass": true,
+          "variant": "dark",
+          "isolation": "isolate",
+          "overflow": "hidden",
+          "backdrop": "blur(10px) saturate(1.4)",
+          "base": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+          "beforeGlow": true,
+          "beforeBlur": "blur(60px)",
+          "beforeAnim": "glass-drift",
+          "afterGrain": true,
+          "afterShadow": "rgba(64, 145, 108, 0.45) 0px 0px 100px 0px inset, rgba(255, 255, 255, 0.32) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset",
+          "afterPointer": true,
+          "hitInside": true
+        },
+        "lights": [
+          {
+            "before": true,
+            "label": "按 JD 匹配简历粘贴或"
+          },
+          {
+            "before": true,
+            "label": "修改旧简历3 份本机简历"
+          }
+        ],
+        "templateCards": [
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "features-glass",
+      "data": {
+        "hero": {
+          "glass": true,
+          "variant": "light",
+          "isolation": "isolate",
+          "overflow": "hidden",
+          "backdrop": "blur(10px) saturate(1.4)",
+          "base": "linear-gradient(160deg, rgba(121, 217, 157, 0.28), rgba(217, 249, 157, 0.22) 52%, rgba(151, 199, 255, 0.2))",
+          "beforeGlow": true,
+          "beforeBlur": "blur(60px)",
+          "beforeAnim": "glass-drift",
+          "afterGrain": true,
+          "afterShadow": "rgba(255, 255, 255, 0.9) 0px 0px 70px 0px inset, rgba(255, 255, 255, 0.54) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.9) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.5) 0px 0px 0px 1px inset",
+          "afterPointer": true,
+          "hitInside": true
+        },
+        "cards": [
+          {
+            "glass": true,
+            "variant": "dark",
+            "isolation": "isolate",
+            "overflow": "hidden",
+            "backdrop": "blur(10px) saturate(1.4)",
+            "base": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+            "beforeGlow": true,
+            "beforeBlur": "blur(60px)",
+            "beforeAnim": "glass-drift",
+            "afterGrain": true,
+            "afterShadow": "rgba(64, 145, 108, 0.45) 0px 0px 100px 0px inset, rgba(255, 255, 255, 0.32) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset",
+            "afterPointer": true,
+            "hitInside": true
+          },
+          {
+            "glass": true,
+            "variant": "dark",
+            "isolation": "isolate",
+            "overflow": "hidden",
+            "backdrop": "blur(10px) saturate(1.4)",
+            "base": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+            "beforeGlow": true,
+            "beforeBlur": "blur(60px)",
+            "beforeAnim": "glass-drift",
+            "afterGrain": true,
+            "afterShadow": "rgba(64, 145, 108, 0.45) 0px 0px 100px 0px inset, rgba(255, 255, 255, 0.32) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset",
+            "afterPointer": true,
+            "hitInside": true
+          }
+        ],
+        "history": {
+          "glass": false,
+          "bg": "rgb(252, 253, 251)",
+          "border": "1px",
+          "backdrop": "none"
+        },
+        "mascot": {
+          "loaded": true,
+          "src": "/images/pig-hero.jpg",
+          "mask": true,
+          "hitIsImg": true,
+          "credit": true
+        }
+      }
+    },
+    {
+      "label": "profile-glass",
+      "data": {
+        "hero": {
+          "glass": true,
+          "variant": "dark",
+          "isolation": "isolate",
+          "overflow": "hidden",
+          "backdrop": "blur(10px) saturate(1.4)",
+          "base": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+          "beforeGlow": true,
+          "beforeBlur": "blur(60px)",
+          "beforeAnim": "glass-drift",
+          "afterGrain": true,
+          "afterShadow": "rgba(64, 145, 108, 0.45) 0px 0px 100px 0px inset, rgba(255, 255, 255, 0.32) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset",
+          "afterPointer": true,
+          "hitInside": true
+        },
+        "dataCard": {
+          "glass": false,
+          "bg": "rgb(252, 253, 251)",
+          "backdrop": "none"
+        },
+        "lists": [
+          {
+            "glass": false,
+            "bg": "rgb(252, 253, 251)",
+            "bodyBg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "glass": false,
+            "bg": "rgb(252, 253, 251)",
+            "bodyBg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "glass": false,
+            "bg": "rgb(252, 253, 251)",
+            "bodyBg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    {
+      "label": "skeleton-gray",
+      "data": {
+        "bg": "rgb(228, 230, 229)",
+        "sweep": "linear-gradient(100deg, rgba(0, 0, 0, 0) 15%, rgba(255, 255, 255, 0.6) 45%, rgba(255, 255, 255, 0.6) 60%, rgba(0, 0, 0, 0) 85%)"
+      }
+    },
+    {
+      "label": "discover-glass",
+      "data": {
+        "searchBackdrop": "blur(10px) saturate(1.3)",
+        "previews": [
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          },
+          {
+            "glass": true,
+            "light": true
+          }
+        ],
+        "note": {
+          "glass": true,
+          "dark": true
+        }
+      }
+    },
+    {
+      "label": "discover-transition-longtasks",
+      "data": {
+        "max": 0,
+        "count": 0,
+        "tasks": []
+      }
+    },
+    {
+      "label": "interview-glass",
+      "data": {
+        "mascotImgs": [
+          {
+            "src": "/images/pig-interviewer.jpg",
+            "loaded": true
+          },
+          {
+            "src": "/images/pig-writing.jpg",
+            "loaded": true
+          }
+        ],
+        "modes": [
+          {
+            "glass": true,
+            "variant": "light"
+          },
+          {
+            "glass": true,
+            "variant": "dark"
+          }
+        ],
+        "stageCss": {
+          "writeAnim": "mascot-write-blink",
+          "framesAnim": "mascot-desk-nod"
+        }
+      }
+    },
+    {
+      "label": "editor-switch-glass",
+      "data": {
+        "glass": true,
+        "variant": "light",
+        "isolation": "isolate",
+        "overflow": "hidden",
+        "backdrop": "blur(10px) saturate(1.4)",
+        "base": "linear-gradient(160deg, rgba(121, 217, 157, 0.28), rgba(217, 249, 157, 0.22) 52%, rgba(151, 199, 255, 0.2))",
+        "beforeGlow": true,
+        "beforeBlur": "blur(60px)",
+        "beforeAnim": "glass-drift",
+        "afterGrain": true,
+        "afterShadow": "rgba(255, 255, 255, 0.9) 0px 0px 70px 0px inset, rgba(255, 255, 255, 0.54) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.9) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.5) 0px 0px 0px 1px inset",
+        "afterPointer": true,
+        "hitInside": true
+      }
+    },
+    {
+      "label": "editor-preview-glass",
+      "data": {
+        "bar": {
+          "glass": true,
+          "variant": "dark",
+          "isolation": "isolate",
+          "overflow": "hidden",
+          "backdrop": "blur(10px) saturate(1.4)",
+          "base": "linear-gradient(150deg, rgba(6, 26, 20, 0.96), rgba(12, 40, 31, 0.94) 55%, rgba(17, 52, 40, 0.96))",
+          "beforeGlow": true,
+          "beforeBlur": "blur(60px)",
+          "beforeAnim": "glass-drift",
+          "afterGrain": true,
+          "afterShadow": "rgba(64, 145, 108, 0.45) 0px 0px 100px 0px inset, rgba(255, 255, 255, 0.32) 0px 0px 30px 0px inset, rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 0px 0px 0px 1px inset",
+          "afterPointer": true,
+          "hitInside": true
+        },
+        "paper": true
+      }
+    },
+    {
+      "label": "nav-frost",
+      "data": {
+        "navBackdrop": "blur(18px) saturate(1.5)",
+        "navGradient": true,
+        "pillGradient": true,
+        "pillBackdrop": "blur(6px)",
+        "plusBorder": "rgba(252, 253, 250, 0.85)"
+      }
+    },
+    {
+      "label": "reduced-motion",
+      "data": {
+        "driftBefore": "16s",
+        "driftAfter": "1e-05s"
+      }
+    },
+    {
+      "label": "console-errors",
+      "data": []
+    }
+  ],
+  "errors": []
+}

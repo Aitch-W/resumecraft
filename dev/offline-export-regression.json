@@ -1,0 +1,56 @@
+{
+  "out": [
+    {
+      "label": "sw-controller-online",
+      "data": {
+        "swReady": true
+      }
+    },
+    {
+      "label": "density-after-toggle",
+      "data": {
+        "className": "resume-paper resume-page layout-centered tone-plain density-compact band-on head-sm en-right name-lg is-editable"
+      }
+    },
+    {
+      "label": "offline-reload",
+      "data": {
+        "rendered": true
+      }
+    },
+    {
+      "label": "offline-fonts",
+      "data": {
+        "puhuitiLoaded": true,
+        "inlineStyle": true
+      }
+    },
+    {
+      "label": "offline-pdf",
+      "data": {
+        "bytes": 350450,
+        "suggestedName": "前端实习·秋招版.pdf"
+      }
+    },
+    {
+      "label": "jpeg-extract",
+      "data": {
+        "start": 2543,
+        "jpgOk": true
+      }
+    },
+    {
+      "label": "font-warnings",
+      "data": {
+        "count": 0,
+        "samples": []
+      }
+    },
+    {
+      "label": "errors",
+      "data": []
+    }
+  ],
+  "errors": [],
+  "fontWarns": []
+}

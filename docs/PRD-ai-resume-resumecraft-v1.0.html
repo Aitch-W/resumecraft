@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#102a43">
+  <title>职构 ResumeCraft｜移动端优先的 AI 简历与面试助手 PRD</title>
+  <style>
+    :root {
+      --ink: #172b4d;
+      --muted: #62748a;
+      --navy: #102a43;
+      --teal: #0f8b8d;
+      --teal-soft: #e7f6f4;
+      --orange: #e87832;
+      --paper: #ffffff;
+      --canvas: #f3f6f8;
+      --line: #dfe7ec;
+      --p0: #b42318;
+      --p0-bg: #fee4e2;
+      --p1: #a15c07;
+      --p1-bg: #fef0c7;
+      --p2: #175cd3;
+      --p2-bg: #e0eaff;
+      --shadow: 0 8px 30px rgba(16, 42, 67, .07);
+      --header-h: 92px;
+      --sidebar-w: 256px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: hidden; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 20px); }
+    body {
+      font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+    button, input, select { font: inherit; }
+    button { cursor: pointer; }
+    a { color: var(--teal); }
+    .header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      min-height: var(--header-h);
+      background: var(--navy);
+      color: #fff;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 14px 26px;
+      box-shadow: 0 4px 18px rgba(16, 42, 67, .18);
+    }
+    .header-title { flex: 1; min-width: 0; }
+    .header h1 { font-size: 20px; line-height: 1.35; letter-spacing: .02em; }
+    .header h1 span { color: #7fe0d5; font-weight: 500; }
+    .header-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: #c9d7e4; font-size: 12px; margin-top: 6px; }
+    .header-actions { display: flex; gap: 8px; }
+    .icon-btn, .print-btn {
+      border: 1px solid rgba(255,255,255,.25);
+      color: #fff;
+      background: rgba(255,255,255,.07);
+      border-radius: 8px;
+      padding: 8px 12px;
+      white-space: nowrap;
+    }
+    .icon-btn:hover, .print-btn:hover { background: rgba(255,255,255,.15); }
+    .sidebar {
+      position: fixed;
+      top: var(--header-h);
+      bottom: 0;
+      left: 0;
+      width: var(--sidebar-w);
+      background: var(--paper);
+      border-right: 1px solid var(--line);
+      padding: 20px 14px 40px;
+      overflow-y: auto;
+      z-index: 900;
+      transition: transform .2s ease;
+    }
+    .nav-label { font-size: 11px; color: #8294a7; letter-spacing: .14em; padding: 0 12px 10px; }
+    .sidebar a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #486581;
+      text-decoration: none;
+      padding: 9px 12px;
+      border-radius: 8px;
+      margin: 2px 0;
+      font-size: 14px;
+      border-left: 3px solid transparent;
+    }
+    .sidebar a .nav-num { width: 22px; color: #9fb3c8; font-size: 11px; font-variant-numeric: tabular-nums; }
+    .sidebar a:hover { background: #f2f7f8; color: var(--teal); }
+    .sidebar a.active { background: var(--teal-soft); color: #087f78; border-left-color: var(--teal); font-weight: 650; }
+    .sidebar a.active .nav-num { color: var(--teal); }
+    .nav-foot { margin: 22px 10px 0; padding: 14px; background: #f6f9fb; border-radius: 10px; color: var(--muted); font-size: 12px; }
+    .main { margin-left: var(--sidebar-w); padding: calc(var(--header-h) + 30px) 34px 60px; transition: margin .2s ease; }
+    .content { max-width: 1240px; margin: 0 auto; }
+    .doc-section {
+      background: var(--paper);
+      border: 1px solid #e7edf1;
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+    .doc-section h2 { font-size: 24px; line-height: 1.35; margin-bottom: 18px; display: flex; align-items: center; gap: 12px; }
+    .section-index { color: var(--teal); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; display: block; margin-bottom: 6px; }
+    .doc-section h3 { font-size: 17px; margin: 26px 0 12px; color: #243b53; }
+    .doc-section h4 { font-size: 15px; margin: 18px 0 8px; color: #334e68; }
+    .doc-section p { color: #486581; margin: 8px 0; }
+    .doc-section ul, .doc-section ol { margin: 8px 0 8px 22px; color: #486581; }
+    .doc-section li { margin: 5px 0; }
+    .hero {
+      background: linear-gradient(130deg, #102a43 0%, #173f5f 58%, #0f8b8d 140%);
+      color: #fff;
+      border: 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after { content: ""; position: absolute; width: 260px; height: 260px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; right: -80px; top: -100px; box-shadow: 0 0 0 50px rgba(255,255,255,.035), 0 0 0 100px rgba(255,255,255,.025); }
+    .hero h2 { font-size: clamp(26px, 4vw, 40px); max-width: 780px; position: relative; z-index: 1; }
+    .hero p { color: #d9e8f1; max-width: 850px; font-size: 16px; position: relative; z-index: 1; }
+    .eyebrow { color: #7fe0d5; font-size: 12px; letter-spacing: .12em; font-weight: 700; margin-bottom: 12px !important; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; position: relative; z-index: 1; }
+    .tag { display: inline-flex; padding: 5px 11px; border-radius: 999px; font-size: 12px; background: #edf5f6; color: #326372; border: 1px solid #dcebec; }
+    .hero .tag { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.2); color: #fff; }
+    .grid { display: grid; gap: 14px; margin: 16px 0; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .card { border: 1px solid var(--line); border-radius: 12px; padding: 18px; background: #fbfdfe; }
+    .card h3, .card h4 { margin: 0 0 8px; }
+    .card p { font-size: 13px; }
+    .metric { border-top: 3px solid var(--teal); }
+    .metric strong { display: block; font-size: 28px; line-height: 1.2; color: var(--navy); margin: 6px 0; }
+    .metric .metric-label { color: var(--muted); font-size: 12px; }
+    .info-box, .warning-box, .success-box {
+      padding: 15px 18px;
+      margin: 16px 0;
+      border-radius: 10px;
+      border-left: 4px solid var(--teal);
+      background: #eef8f7;
+      color: #365c63;
+    }
+    .warning-box { border-left-color: var(--orange); background: #fff7ed; color: #7c4a21; }
+    .success-box { border-left-color: #189a67; background: #edf9f3; color: #286548; }
+    .info-box p, .warning-box p, .success-box p { color: inherit; }
+    .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+    th { background: #f3f7f9; color: #334e68; text-align: left; padding: 12px; font-weight: 650; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    td { padding: 12px; border-bottom: 1px solid #e8eef2; color: #486581; vertical-align: top; min-width: 80px; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #fbfdfd; }
+    td ul { margin: 0 0 0 16px; font-size: 12px; }
+    td li { margin: 3px 0; }
+    .priority { display: inline-flex; justify-content: center; min-width: 38px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 750; white-space: nowrap; }
+    .priority-p0 { background: var(--p0-bg); color: var(--p0); }
+    .priority-p1 { background: var(--p1-bg); color: var(--p1); }
+    .priority-p2 { background: var(--p2-bg); color: var(--p2); }
+    .risk-high { background: var(--p0-bg); color: var(--p0); }
+    .risk-medium { background: var(--p1-bg); color: var(--p1); }
+    .risk-low { background: #e6f6ef; color: #137a50; }
+    .status-dot { display: inline-flex; align-items: center; gap: 6px; color: #137a50; font-size: 12px; }
+    .status-dot::before { content: ""; width: 7px; height: 7px; background: #20a875; border-radius: 50%; }
+    .flow { display: flex; gap: 8px; align-items: stretch; flex-wrap: wrap; margin: 14px 0; }
+    .flow-step { flex: 1 1 125px; min-width: 110px; background: #f2f8f8; border: 1px solid #d5e9e7; border-radius: 10px; padding: 13px; color: #285d62; font-size: 13px; position: relative; }
+    .flow-step strong { display: block; color: #153f4a; margin-bottom: 4px; }
+    .flow-num { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--teal); color: #fff; font-size: 11px; margin-bottom: 8px; }
+    .phone-flow { max-width: 420px; border: 6px solid #233f55; border-radius: 26px; padding: 16px; background: #f8fbfc; margin: 16px auto; box-shadow: 0 12px 30px rgba(16,42,67,.12); }
+    .phone-bar { height: 44px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); margin-bottom: 12px; color: #486581; font-size: 12px; }
+    .phone-block { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 8px 0; color: #62748a; font-size: 12px; }
+    .phone-action { position: sticky; bottom: 0; background: var(--teal); color: #fff; text-align: center; padding: 11px; border-radius: 10px; margin-top: 12px; font-size: 13px; }
+    .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0 10px; }
+    .filter-btn { border: 1px solid var(--line); background: #fff; color: #486581; padding: 7px 13px; border-radius: 8px; font-size: 13px; }
+    .filter-btn:hover, .filter-btn[aria-pressed="true"] { border-color: var(--teal); color: #087f78; background: var(--teal-soft); }
+    .search-input, .select-input { border: 1px solid var(--line); border-radius: 8px; padding: 8px 11px; color: #334e68; background: #fff; min-width: 210px; }
+    .filter-count { color: var(--muted); font-size: 12px; margin-left: auto; }
+    .sort-btn { border: 0; background: transparent; color: inherit; font-weight: inherit; padding: 0; }
+    .sort-btn::after { content: " ↕"; color: #9fb3c8; }
+    .timeline { position: relative; margin: 20px 0 10px 8px; padding-left: 25px; border-left: 2px solid #cde4e3; }
+    .timeline-item { position: relative; margin-bottom: 18px; padding: 0 0 4px 4px; }
+    .timeline-item::before { content: ""; position: absolute; width: 11px; height: 11px; border: 3px solid #fff; border-radius: 50%; background: var(--teal); left: -34px; top: 7px; box-shadow: 0 0 0 1px #8fc7c2; }
+    .timeline-item strong { color: #243b53; }
+    .timeline-item span { display: block; font-size: 12px; color: var(--muted); }
+    details { border: 1px solid var(--line); border-radius: 10px; margin: 10px 0; background: #fbfdfe; }
+    summary { cursor: pointer; padding: 13px 16px; font-weight: 650; color: #334e68; }
+    details > div { padding: 0 16px 16px; }
+    .checklist { list-style: none; margin-left: 0 !important; }
+    .checklist li { padding: 8px 0 8px 27px; border-bottom: 1px solid #edf1f4; position: relative; }
+    .checklist li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 13px; height: 13px; border: 1.5px solid #8fa6b8; border-radius: 3px; }
+    .small { font-size: 12px; color: var(--muted); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px; background: #f0f4f7; border-radius: 4px; padding: 2px 5px; color: #3e566b; }
+    .mobile-only-note { display: none; }
+    .nav-overlay { display: none; }
+    body.nav-collapsed { --sidebar-w: 0px; }
+    body.nav-collapsed .sidebar { transform: translateX(-256px); }
+    @media (max-width: 1050px) {
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 860px) {
+      :root { --header-h: 104px; }
+      body { font-size: 14px; }
+      .header { padding: 12px 14px; gap: 10px; align-items: flex-start; }
+      .header h1 { font-size: 16px; }
+      .header-meta { gap: 3px 10px; font-size: 10px; max-height: 35px; overflow: hidden; }
+      .print-btn { display: none; }
+      .icon-btn { padding: 7px 9px; }
+      .sidebar { width: 260px; transform: translateX(-270px); box-shadow: 12px 0 35px rgba(16,42,67,.15); }
+      body.nav-open .sidebar { transform: translateX(0); }
+      body.nav-open .nav-overlay { display: block; position: fixed; inset: var(--header-h) 0 0 0; background: rgba(16,42,67,.42); z-index: 850; }
+      .main { margin-left: 0; padding: calc(var(--header-h) + 16px) 12px 40px; }
+      .doc-section { padding: 20px 16px; border-radius: 12px; margin-bottom: 14px; }
+      .doc-section h2 { font-size: 21px; }
+      .grid-2, .grid-4 { grid-template-columns: 1fr; }
+      .filter-count { width: 100%; margin-left: 0; }
+      .search-input { min-width: 100%; width: 100%; }
+      .mobile-only-note { display: block; }
+      .flow-step { flex-basis: 45%; }
+      .table-wrap { border-radius: 8px; }
+      table { min-width: 720px; }
+      .no-min table, table.no-min { min-width: 100%; }
+      .nav-foot { display: none; }
+    }
+    @media print {
+      :root { --header-h: 0px; }
+      body { background: #fff; font-size: 10pt; }
+      .header, .sidebar, .filters, .nav-overlay, .print-btn { display: none !important; }
+      .main { margin: 0; padding: 0; }
+      .content { max-width: none; }
+      .doc-section { box-shadow: none; border: 0; border-radius: 0; padding: 12px 0; margin: 0; break-inside: auto; }
+      .hero { color: #000; background: #fff; border-bottom: 2px solid #000; }
+      .hero p, .hero h2, .eyebrow { color: #000; }
+      .hero .tag { color: #000; border-color: #aaa; }
+      .card, .flow-step { break-inside: avoid; }
+      .table-wrap { overflow: visible; border: 0; }
+      table { min-width: 100% !important; font-size: 8pt; }
+      th, td { padding: 5px; }
+      details { break-inside: avoid; }
+      details > div { display: block; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <button class="icon-btn" id="navToggle" aria-label="展开或收起目录" aria-expanded="true">目录</button>
+    <div class="header-title">
+      <h1>职构 ResumeCraft <span>｜产品需求文档</span></h1>
+      <div class="header-meta">
+        <span>版本：V1.2</span>
+        <span>作者：项目组（1 人）</span>
+        <span>日期：2026-11-12</span>
+        <span>状态：大赛方案 · 待评审</span>
+        <span>形态：Mobile Web / PWA</span>
+      </div>
+    </div>
+    <div class="header-actions"><button class="print-btn" id="printButton">打印 / 导出 PDF</button></div>
+  </header>
+
+  <nav class="sidebar" aria-label="文档目录">
+    <div class="nav-label">PRODUCT REQUIREMENTS</div>
+    <a href="#overview" class="active"><span class="nav-num">01</span>产品概览</a>
+    <a href="#background"><span class="nav-num">02</span>需求背景</a>
+    <a href="#scope"><span class="nav-num">03</span>范围与优先级</a>
+    <a href="#flows"><span class="nav-num">04</span>用户流程与交互</a>
+    <a href="#strategy"><span class="nav-num">05</span>策略矩阵</a>
+    <a href="#features"><span class="nav-num">06</span>功能清单</a>
+    <a href="#ai-data"><span class="nav-num">07</span>AI、数据与隐私</a>
+    <a href="#timeline"><span class="nav-num">08</span>排期规划</a>
+    <a href="#collaboration"><span class="nav-num">09</span>协作流程</a>
+    <a href="#risks"><span class="nav-num">10</span>风险与应对</a>
+    <a href="#acceptance"><span class="nav-num">11</span>验收与演示</a>
+    <a href="#appendix"><span class="nav-num">12</span>附录</a>
+    <div class="nav-foot">文档约定：P0 为 MVP 必须能力，P1 为重要增强，P2 为后续版本。所有指标均为待验证目标，不代表已有成绩。</div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main class="main">
+    <div class="content">
+      <section class="doc-section hero" id="overview">
+        <p class="eyebrow">QODER 高校创造力大赛参赛项目</p>
+        <h2>一部手机，从一份经历到一场面试。</h2>
+        <p>职构 ResumeCraft（暂定名）是移动端优先、本地优先的 AI 简历与面试助手。用户无需安装原生 App，即可在手机浏览器或 PWA 中离线制作简历，并在联网时完成 AI 润色、JD 定向生成、能力缺口分析、开源项目推荐与模拟面试。</p>
+        <div class="tag-list">
+          <span class="tag">移动端优先</span><span class="tag">本地离线可用</span><span class="tag">触屏拖拽编辑</span><span class="tag">JD 定向生成</span><span class="tag">事实约束 AI</span><span class="tag">简历到面试闭环</span>
+        </div>
+      </section>
+
+      <section class="doc-section" id="background">
+        <span class="section-index">01 / PRODUCT CONTEXT</span>
+        <h2>需求背景</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>用户问题</h3>
+            <ul>
+              <li>临时发现岗位时，身边没有电脑，无法及时修改和投递简历。</li>
+              <li>模板工具解决排版，却不解决“经历普通、表达空泛、与 JD 不匹配”。</li>
+              <li>通用 AI 能写文案，但容易虚构事实，且缺少简历结构、版本与导出闭环。</li>
+              <li>知道经历不足，却不知道该补什么项目；投完简历，也缺少针对性面试准备。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>产品解法</h3>
+            <ul>
+              <li>以手机为核心终端，提供可安装 PWA、离线编辑、触屏模块排序和 PDF 导出。</li>
+              <li>以个人基本信息或已有简历为事实底座，结合即时 JD 生成定向草稿。</li>
+              <li>所有 AI 修改可预览、可撤回，不自动覆盖原稿，不编造经历与指标。</li>
+              <li>把“差距诊断 → 项目补足建议 → 定向简历 → 模拟面试”串成一条路径。</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>目标用户</h3>
+        <div class="table-wrap no-min">
+          <table class="no-min">
+            <thead><tr><th>用户群体</th><th>量化特征</th><th>核心任务</th><th>主要痛点</th></tr></thead>
+            <tbody>
+              <tr><td>在校求职者</td><td>首次创建简历；项目经历少于 2 段</td><td>快速做出结构完整的第一份简历</td><td>不会组织经历，容易堆砌课程和自我评价</td></tr>
+              <tr><td>应届与实习生</td><td>已有 1 份简历；7 天内投递 2 个以上岗位</td><td>按 JD 快速生成不同版本</td><td>重复改排版和关键词，版本难管理</td></tr>
+              <tr><td>转方向求职者</td><td>目标岗位与既有经历名称不一致</td><td>把既有经历转化为岗位可理解的项目证据</td><td>能力迁移表达弱，差距定位不清</td></tr>
+              <tr><td>面试准备者</td><td>已选定 1 份简历和 1 个 JD</td><td>获得与本人经历相关的练习题</td><td>通用题库缺少项目追问和岗位针对性</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>产品目标与成功指标</h3>
+        <p class="small">目标周期：MVP 发布后 30 天；数据来源：本地匿名事件统计、20 名目标用户可用性测试、50 段经历与 20 份 JD 的评测集。以下为验收目标，需通过测试校准。</p>
+        <div class="grid grid-3">
+          <div class="card metric"><span class="metric-label">核心任务完成</span><strong>≥ 85%</strong><p>测试用户无需协助完成“新建/导入 → 手机编辑 → PDF 导出”；全流程中位时长 ≤ 10 分钟。</p></div>
+          <div class="card metric"><span class="metric-label">JD 闭环任务成功</span><strong>≥ 90%</strong><p>测试用户完成“选择事实底座 → 输入 JD → 生成定向简历 → 生成面试题”，且无需开发者介入。</p></div>
+          <div class="card metric"><span class="metric-label">AI 事实一致性</span><strong>≥ 98%</strong><p>评测样本中，AI 新增未提供且无法由原文推导的雇主、时间、学历、项目结果等事实占比 ≤ 2%。</p></div>
+        </div>
+
+        <h3>质量护栏</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>指标</th><th>目标值</th><th>测试方式</th></tr></thead>
+            <tbody>
+              <tr><td>离线核心能力可用率</td><td>100%</td><td>首次加载后断网，新建、编辑、排序、保存、预览、导出和恢复均可用；AI 显示明确离线状态。</td></tr>
+              <tr><td>PDF 导出成功率</td><td>≥ 99%（100 次测试）</td><td>Android Chrome 与 iOS Safari 各覆盖标准、长文本、中英混排数据。</td></tr>
+              <tr><td>AI 草稿结构化成功率</td><td>≥ 98%</td><td>输出通过 Resume JSON Schema 校验；失败结果不写入正式简历。</td></tr>
+              <tr><td>本地数据恢复成功率</td><td>100%</td><td>刷新、关闭重开、异常退出、离线重启后，最近已保存内容不丢失。</td></tr>
+              <tr><td>用户价值感知</td><td>满意度 ≥ 4.2/5</td><td>20 名测试者完成闭环后问卷；同时记录 AI 建议采纳率，目标 ≥ 40%。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>约束与依赖</h3>
+        <div class="grid grid-2">
+          <div class="card"><h4>资源与时间</h4><p>1 人完成产品、设计、开发和测试；项目须在 2026-11-30 前提交，内部目标为 11-29 18:00 前完成。11-13 至 11-29 按 15 个可投入人天估算，计划 12 人天、保留 3 人天缓冲。</p></div>
+          <div class="card"><h4>技术与设备</h4><p>优先覆盖 360–430 CSS px 视口、Android Chrome 与 iOS Safari；桌面 Chrome/Edge 仅做兼容。触屏排序不能依赖桌面 HTML5 Drag &amp; Drop。</p></div>
+          <div class="card"><h4>AI 与网络</h4><p>MVP 的 AI 默认在用户授权后，通过服务端 AI 网关调用外部模型 API，需要网络；平台 Key 不下发到前端。离线时核心编辑不中断，本地大模型离线 AI 属于 P2。</p></div>
+          <div class="card"><h4>外部依赖</h4><p>模型 API、服务端限流存储、隐私友好型人机验证服务、赛前 8 条人工核验的开源项目、5 名测试用户、中文 PDF 字体与打印能力；提交后扩充至 20 个项目与 20 名用户。</p></div>
+        </div>
+
+        <h3>差异化定位</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>产品类型</th><th>常见优势</th><th>待解决空缺</th><th>本项目策略</th></tr></thead>
+            <tbody>
+              <tr><td>传统模板编辑器</td><td>排版与模板丰富</td><td>内容优化和岗位匹配较弱</td><td>以 JD 和事实底座驱动内容，而非只换模板</td></tr>
+              <tr><td>在线 AI 简历工具</td><td>生成效率高</td><td>云端依赖、事实可信与移动离线体验待验证</td><td>本地优先、AI 差异预览、事实锁定、离线编辑</td></tr>
+              <tr><td>通用聊天式 AI</td><td>表达与生成能力强</td><td>缺少结构化简历、版本、导出和面试闭环</td><td>把 AI 嵌入完整求职任务，而非独立聊天框</td></tr>
+              <tr><td>招聘平台附属工具</td><td>岗位资源丰富</td><td>个人数据与跨平台迁移受限</td><td>用户拥有本地数据，可导入导出，后续再扩展云同步</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">注：以上为产品假设，正式路演前应通过 3–5 款竞品的实测补齐证据，不使用未经验证的市场份额或效果数字。</p>
+      </section>
+
+      <section class="doc-section" id="scope">
+        <span class="section-index">02 / SCOPE</span>
+        <h2>范围与版本边界</h2>
+        <div class="success-box"><strong>大赛提交版定义：</strong>7 项 P0 均采用轻量实现，形成“手机离线制作 → 联网 AI 优化 → JD 定向生成 → 差距与项目建议 → 模拟面试 → PDF 导出”的完整演示链路。赛前仅提供 1 套模板、8 个核验项目和固定示例数据；完整历史版本、文件解析、自定义模板及其余 P1/P2 全部提交后处理。</div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>MoSCoW</th><th>范围</th><th>功能点</th><th>交付判断</th></tr></thead>
+            <tbody>
+              <tr><td><span class="priority priority-p0">Must</span></td><td>大赛提交版</td><td>移动 PWA 与本地存储、资料录入、触屏编辑与单模板/PDF、公网 AI 网关与经历优化、JD 定向生成、规则化差距分析与 8 个项目推荐、模拟面试题</td><td>缺一不可；轻量实现合计 9 人天，另含联调、验收与演示 3 人天</td></tr>
+              <tr><td><span class="priority priority-p1">Should</span></td><td>提交后增强</td><td>文件解析、版本恢复、扩充模板、JD 覆盖评分、作答反馈、补足计划、本地服务器备份、完整异常态、引导、无障碍、统计</td><td>赛前仅实现 P0 验收必需的异常与示例子集，其余全部顺延</td></tr>
+              <tr><td><span class="priority priority-p2">Could</span></td><td>后续版本</td><td>云上传与多设备同步、用户模板导入、本地大模型、语音面试、投递追踪、在线更新项目/模板库</td><td>有资源且 P0 验收通过后启动</td></tr>
+              <tr><td><span class="priority">Won't</span></td><td>本期明确不做</td><td>自动批量投递、代写虚构经历、承诺录用或 ATS 通过率、企业端招聘管理、原生 iOS/Android App、社交社区</td><td>避免范围蔓延与不当价值承诺</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>离线能力边界</h3>
+        <div class="grid grid-2">
+          <div class="card"><h4>无网络仍可用</h4><ul><li>新建与手动填写简历</li><li>模块增删、触屏排序、模板切换</li><li>本地保存、历史恢复、PDF 导出</li><li>查看已缓存的 AI 结果与本地项目库</li><li>查看已生成的面试题并本地作答</li></ul></div>
+          <div class="card"><h4>MVP 需要联网</h4><ul><li>AI 润色与经历项目化</li><li>JD 定向简历生成</li><li>新的 AI 差距解释与面试题生成</li><li>打开外部开源仓库链接</li></ul><p>无网络或未配置模型时，AI 入口保留但说明原因，不阻塞手动流程。</p></div>
+        </div>
+
+        <h3>本地存储口径</h3>
+        <p>移动端主存储为当前设备的 PWA 本地数据库，避免“手机必须连接家中电脑才能使用”。本地服务器降级为 P1 的可选备份/同步节点，云上传与多设备一键同步为 P2。所有存储均默认不离开用户设备，只有用户主动触发 AI 时，才发送当前任务所需的最小数据。</p>
+      </section>
+
+      <section class="doc-section" id="flows">
+        <span class="section-index">03 / MOBILE EXPERIENCE</span>
+        <h2>用户流程与移动交互</h2>
+        <h3>核心流程 A：手机上完成一份简历</h3>
+        <div class="flow">
+          <div class="flow-step"><span class="flow-num">1</span><strong>打开 PWA</strong>有网/离线均可进入本地工作区</div>
+          <div class="flow-step"><span class="flow-num">2</span><strong>建立事实底座</strong>填写基本信息或粘贴已有简历</div>
+          <div class="flow-step"><span class="flow-num">3</span><strong>触屏编辑</strong>拖动模块、点选字段、切换模板</div>
+          <div class="flow-step"><span class="flow-num">4</span><strong>AI 可选优化</strong>查看前后对比后逐条采纳</div>
+          <div class="flow-step"><span class="flow-num">5</span><strong>预览与导出</strong>检查 A4 分页并导出/分享 PDF</div>
+        </div>
+
+        <h3>核心流程 B：基于 JD 生成定向简历</h3>
+        <div class="flow">
+          <div class="flow-step"><span class="flow-num">1</span><strong>选择基础版本</strong>明确使用哪份本地简历与资料</div>
+          <div class="flow-step"><span class="flow-num">2</span><strong>粘贴 JD</strong>识别岗位、职责、技能与关键词</div>
+          <div class="flow-step"><span class="flow-num">3</span><strong>确认事实范围</strong>展示本次发送给模型的数据</div>
+          <div class="flow-step"><span class="flow-num">4</span><strong>生成定向草稿</strong>重排模块并优化表达，不覆盖原稿</div>
+          <div class="flow-step"><span class="flow-num">5</span><strong>对比与导出</strong>查看变更理由，人工确认后保存新版本</div>
+          <div class="flow-step"><span class="flow-num">6</span><strong>进入面试</strong>基于同一份简历与 JD 生成练习题</div>
+        </div>
+
+        <h3>核心流程 C：差距诊断与项目补足</h3>
+        <p>系统先区分“简历中没写”与“实际能力缺失”，只把前者作为表达优化，把后者作为学习建议。推荐项包含开源项目、关联岗位技能、推荐理由、难度、预计投入和可完成任务，不得把尚未完成的项目自动写成用户经历。</p>
+
+        <h3>移动端页面结构</h3>
+        <div class="grid grid-2">
+          <div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>页面</th><th>首屏任务</th><th>主要移动交互</th></tr></thead>
+                <tbody>
+                  <tr><td>本地工作区</td><td>继续最近简历或新建</td><td>大卡片列表、底部新建按钮、离线状态标识</td></tr>
+                  <tr><td>简历编辑器</td><td>编辑当前模块</td><td>单列模块流、拖拽手柄、全屏字段编辑、底部预览</td></tr>
+                  <tr><td>JD 工作台</td><td>粘贴 JD 并选择基础简历</td><td>多行输入、步骤进度、底部生成按钮</td></tr>
+                  <tr><td>AI 对比页</td><td>理解并确认修改</td><td>“原文/建议”分段切换、逐条采纳、撤销</td></tr>
+                  <tr><td>诊断与推荐</td><td>查看最影响匹配度的缺口</td><td>缺口折叠卡、项目筛选、收藏与补足清单</td></tr>
+                  <tr><td>模拟面试</td><td>逐题练习</td><td>题卡、分类标签、文本作答、下一题固定操作</td></tr>
+                  <tr><td>数据设置</td><td>备份、恢复、删除与模型配置</td><td>权限说明、数据范围确认、危险操作二次确认</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="phone-flow" aria-label="移动编辑器线框示意">
+            <div class="phone-bar"><span>返回</span><strong>简历编辑</strong><span>已本地保存</span></div>
+            <div class="phone-block"><strong>基本信息</strong><br>姓名、求职方向、联系方式</div>
+            <div class="phone-block"><strong>项目经历</strong><br>校园二手交易小程序<br><span class="mono">拖动手柄</span>　编辑　AI 优化</div>
+            <div class="phone-block"><strong>教育经历</strong><br>学校、专业、时间</div>
+            <div class="phone-block">＋ 添加模块</div>
+            <div class="phone-action">预览并导出 PDF</div>
+          </div>
+        </div>
+
+        <h3>触屏设计硬性规则</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>场景</th><th>设计规则</th><th>验收标准</th></tr></thead>
+            <tbody>
+              <tr><td>模块排序</td><td>使用专用拖动手柄和 Pointer Events；同时提供“上移/下移”替代操作</td><td>360 px 视口可完成首末模块互换；不依赖 hover，不误触正文滚动</td></tr>
+              <tr><td>触控目标</td><td>主要按钮、拖动手柄、折叠入口均保留足够点击区域</td><td>主要触控目标不小于 44 × 44 CSS px，目标间距 ≥ 8 px</td></tr>
+              <tr><td>字段编辑</td><td>手机端采用单列或全屏底部面板；键盘弹出时保持当前字段可见</td><td>聚焦输入框后无遮挡，完成/取消操作始终可达</td></tr>
+              <tr><td>AI 对比</td><td>不采用桌面左右双栏，改为原文/建议切换及逐条差异卡</td><td>无需横向滚动即可阅读全文，采纳与撤销各不超过 2 次点击</td></tr>
+              <tr><td>底部操作</td><td>主操作固定在安全区上方，不覆盖内容与系统手势</td><td>适配 env(safe-area-inset-bottom)，长页面滚动后操作仍可达</td></tr>
+              <tr><td>长简历与 JD</td><td>文本区自动扩展、显示字数、允许系统粘贴；超长内容分段展示</td><td>8,000 字 JD 可输入、提交与返回继续编辑，原文不丢失</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>关键状态</h3>
+        <div class="grid grid-4">
+          <div class="card"><h4>空状态</h4><p>提供“从基本信息开始”“粘贴旧简历”“使用示例体验”三条路径，不展示空白编辑器。</p></div>
+          <div class="card"><h4>离线状态</h4><p>顶部持续显示“离线 · 更改保存在本机”；AI 按钮说明需要联网，不反复报错。</p></div>
+          <div class="card"><h4>生成状态</h4><p>显示当前步骤、可取消、离开前自动保存输入；超时后可重试，不重复创建版本。</p></div>
+          <div class="card"><h4>失败状态</h4><p>区分无密钥、额度不足、网络、结构校验失败；保留原稿与 JD，提供可复制错误摘要。</p></div>
+        </div>
+      </section>
+
+      <section class="doc-section" id="strategy">
+        <span class="section-index">04 / USER STRATEGY</span>
+        <h2>策略矩阵</h2>
+        <p>预期效果均为 MVP 测试目标，依据核心任务漏斗和 20 名目标用户测试验证，不将目标写成既有成果。</p>
+        <div class="filters">
+          <input class="search-input" id="strategySearch" type="search" placeholder="搜索用户分群或策略" aria-label="搜索策略矩阵">
+          <select class="select-input" id="strategyPriority" aria-label="按优先级筛选策略"><option value="all">全部优先级</option><option value="P0">P0</option><option value="P1">P1</option></select>
+        </div>
+        <div class="table-wrap">
+          <table id="strategyTable">
+            <thead><tr><th><button class="sort-btn" data-sort="0">用户分群</button></th><th>分群特征</th><th>策略手段</th><th>量化预期效果</th><th>难度</th><th><button class="sort-btn" data-sort="5">优先级</button></th></tr></thead>
+            <tbody>
+              <tr data-priority="P0"><td>首次创建者</td><td>本地简历数为 0；首次打开 PWA</td><td>三步创建、学生示例、字段级提示、默认单栏模板</td><td>核心任务完成率 ≥ 85%；中位时长 ≤ 10 分钟</td><td>低</td><td><span class="priority priority-p0">P0</span></td></tr>
+              <tr data-priority="P0"><td>弱表达用户</td><td>已有 1 份简历；至少选择 1 段经历优化</td><td>STAR 表达建议、原文/建议切换、事实锁定、逐条采纳</td><td>AI 建议采纳率 ≥ 40%；事实不一致率 ≤ 2%</td><td>中</td><td><span class="priority priority-p0">P0</span></td></tr>
+              <tr data-priority="P0"><td>定向投递者</td><td>24 小时内提交 JD ≥ 1 次；已有事实底座</td><td>JD 结构化、定向草稿、变更理由、另存新版本</td><td>JD 闭环任务成功率 ≥ 90%；草稿结构有效率 ≥ 98%</td><td>高</td><td><span class="priority priority-p0">P0</span></td></tr>
+              <tr data-priority="P0"><td>项目不足者</td><td>项目经历少于 2 段，或识别出技能证据缺口 ≥ 2 项</td><td>证据型差距卡、本地核验项目库、难度与任务清单</td><td>推荐详情打开率 ≥ 40%；收藏/加入计划率 ≥ 20%</td><td>中</td><td><span class="priority priority-p0">P0</span></td></tr>
+              <tr data-priority="P1"><td>面试准备者</td><td>已保存定向简历并首次进入面试模块</td><td>按项目、技能、行为、场景分组出题与作答反馈</td><td>题目相关度人工评分 ≥ 4/5；至少 60% 用户完成 3 题</td><td>中</td><td><span class="priority priority-p1">P1</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="features">
+        <span class="section-index">05 / FUNCTIONAL REQUIREMENTS</span>
+        <h2>功能清单与验收标准</h2>
+        <p>P0 工时为截止日下的轻量实现估算，包含开发与自测，不含跨模块联调、用户测试和缓冲；P1/P2 为提交后完整功能估算。负责人均为项目组（待定具体成员）。P0 共 7 项，占全部 24 项的 <strong>29.2%</strong>，合计 9 人天。</p>
+        <div class="filters" role="group" aria-label="按优先级筛选功能">
+          <button class="filter-btn feature-filter" data-priority="all" aria-pressed="true">全部</button>
+          <button class="filter-btn feature-filter" data-priority="p0" aria-pressed="false">P0 · 必须</button>
+          <button class="filter-btn feature-filter" data-priority="p1" aria-pressed="false">P1 · 重要</button>
+          <button class="filter-btn feature-filter" data-priority="p2" aria-pressed="false">P2 · 后续</button>
+          <input class="search-input" id="featureSearch" type="search" placeholder="搜索功能或验收标准" aria-label="搜索功能清单">
+          <span class="filter-count" id="featureCount">显示 24 / 24 项</span>
+        </div>
+        <div class="table-wrap">
+          <table id="featureTable">
+            <thead><tr><th>#</th><th>功能名称</th><th>优先级</th><th>功能描述</th><th>验收标准</th><th>预估工时</th><th>负责人</th></tr></thead>
+            <tbody>
+              <tr data-priority="p0"><td>1</td><td>移动 PWA 与离线本地工作区</td><td><span class="priority priority-p0">P0</span></td><td>手机浏览器可安装；简历数据默认保存在当前设备，提供离线状态与本地数据管理。</td><td><ul><li>首次加载后断网，新建、编辑、保存、预览、导出均可用</li><li>刷新、关闭重开及异常退出后已保存内容恢复率 100%</li><li>未触发 AI 时无简历内容外发请求</li></ul></td><td>1.5 人天</td><td>待定</td></tr>
+              <tr data-priority="p0"><td>2</td><td>基本信息与旧简历文本录入</td><td><span class="priority priority-p0">P0</span></td><td>通过表单建立事实底座，也可粘贴旧简历文本并在保存前确认字段。</td><td><ul><li>必填字段即时校验，错误定位到具体字段</li><li>8,000 字旧简历文本可粘贴、编辑与恢复</li><li>保存前展示结构化预览，用户确认后才入库</li></ul></td><td>0.5 人天</td><td>待定</td></tr>
+              <tr data-priority="p0"><td>3</td><td>触屏模块编辑、单套模板与 PDF</td><td><span class="priority priority-p0">P0</span></td><td>模块增删改和触屏排序；提交版内置 1 套单栏模板；手机端预览、导出或系统分享 PDF。</td><td><ul><li>360/390/430 px 视口可完成首末模块排序，无页面误滚动</li><li>主要触控目标 ≥ 44 px，模板切换不丢内容</li><li>赛前 20 次导出无中文或长文本截断；赛后完成 100 次、成功率 ≥ 99%</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p0"><td>4</td><td>公网 AI 生成服务与经历优化</td><td><span class="priority priority-p0">P0</span></td><td>通过服务端 AI 网关提供润色和项目化；平台 Key 仅保存在服务端，接入人机验证、IP 限流及超限演示降级。</td><td><ul><li>未通过服务端人机验证不得调用模型，伪造客户端验证状态无效</li><li>默认每 IP 20 次/天、每设备 5 次/天，超限返回 429 且模型调用数为 0</li><li>超限切换固定演示结果并持续标注“演示结果 · 非实时生成”，保留用户原文</li><li>赛前 10 段样本零新增事实；赛后 50 段样本事实不一致率 ≤ 2%</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p0"><td>5</td><td>基于资料与 JD 的定向简历生成</td><td><span class="priority priority-p0">P0</span></td><td>选择基本信息或已有简历，粘贴 JD，生成结构化定向草稿并另存新版本。</td><td><ul><li>支持 8,000 字 JD，生成前确认数据范围</li><li>赛前 5 份 JD 结构有效率 100%；赛后 20 份 ≥ 98%，闭环成功率 ≥ 90%</li><li>不新增未提供事实，不覆盖基础版本，可查看变更理由</li></ul></td><td>1 人天</td><td>待定</td></tr>
+              <tr data-priority="p0"><td>6</td><td>简历差距分析与开源项目推荐</td><td><span class="priority priority-p0">P0</span></td><td>赛前通过 JD 关键词与技能标签规则识别证据缺口，从本地人工核验项目库推荐任务。</td><td><ul><li>每个缺口说明 JD 要求、现有证据与差距类型</li><li>赛前种子库 ≥ 8 个项目，赛后扩充至 20 个；含链接、理由、难度、投入和任务</li><li>未核验链接不得展示为事实；未完成项目不得自动写入经历</li></ul></td><td>1 人天</td><td>待定</td></tr>
+              <tr data-priority="p0"><td>7</td><td>基于简历与 JD 的模拟面试题</td><td><span class="priority priority-p0">P0</span></td><td>生成项目深挖、岗位技能、行为与场景题，移动题卡支持本地保存。</td><td><ul><li>每次 ≥ 15 题，覆盖 4 类且每题含考察点与至少 1 个追问</li><li>赛前 5 组、赛后 20 组测试重复率 ≤ 10%，相关度人工评分 ≥ 4/5</li><li>生成后可离线查看；失败不丢失已选择题库</li></ul></td><td>1 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>8</td><td>PDF / DOCX 旧简历文件解析</td><td><span class="priority priority-p1">P1</span></td><td>上传本地文件并解析为待确认字段，文件默认不上传云端。</td><td><ul><li>20 份标准样本字段解析准确率 ≥ 90%</li><li>扫描件或不支持格式给出明确原因，可退回文本粘贴</li><li>解析结果确认前不覆盖已有简历</li></ul></td><td>3 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>9</td><td>多版本与历史恢复</td><td><span class="priority priority-p1">P1</span></td><td>保存 JD 定向版本和最近编辑快照，支持重命名、复制、恢复与删除。</td><td><ul><li>至少保留最近 20 个快照，恢复前可预览</li><li>AI 生成与手动保存均形成独立记录</li><li>恢复操作可撤销，删除需二次确认</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>10</td><td>模板扩充与样式自定义</td><td><span class="priority priority-p1">P1</span></td><td>由提交版 1 套扩充至 3 套模板，并调整主题色、字号、行距、页边距和模块显示。</td><td><ul><li>配置实时预览且可恢复默认</li><li>3 套模板共用数据，样式切换不修改正文</li><li>导出 PDF 与预览在测试数据集上无分页溢出</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>11</td><td>JD 关键词覆盖与匹配解释</td><td><span class="priority priority-p1">P1</span></td><td>展示 JD 要求与简历证据的映射，不输出录用承诺或伪精确 ATS 分数。</td><td><ul><li>每个关键词标注“已有证据/表达缺失/能力缺口”</li><li>点击可定位对应简历模块</li><li>评测集要求抽取召回率 ≥ 90%，允许人工修正</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>12</td><td>面试作答与 AI 反馈</td><td><span class="priority priority-p1">P1</span></td><td>文本作答后，依据事实底座和考察点给出结构、证据与表达反馈。</td><td><ul><li>反馈至少覆盖 3 个维度并引用回答原文</li><li>答案本地保存，离线时可继续作答</li><li>不虚构用户未提供的项目细节</li></ul></td><td>3 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>13</td><td>项目收藏与补足计划</td><td><span class="priority priority-p1">P1</span></td><td>收藏推荐项目，拆分为可完成任务，完成后由用户补充真实经历。</td><td><ul><li>计划包含任务、预计投入、完成状态和关联缺口</li><li>刷新后状态恢复率 100%</li><li>完成任务只提示更新简历，不自动生成虚假经历</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>14</td><td>本地服务器备份与同步</td><td><span class="priority priority-p1">P1</span></td><td>用户主动配置同一局域网内的本地服务器，用于导出备份和设备间手动同步。</td><td><ul><li>未配置服务器不影响手机端全部 P0 核心功能</li><li>备份含版本与校验信息，损坏文件不得覆盖本地数据</li><li>同步前展示差异，冲突保留双方版本</li></ul></td><td>4 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>15</td><td>全链路异常、空与加载状态</td><td><span class="priority priority-p1">P1</span></td><td>统一离线、无密钥、人机验证失败、限流、超时、空数据、存储不足与解析失败状态。</td><td><ul><li>每类状态均有原因、下一步与数据保留说明</li><li>仅额度/预算超限进入演示模式，网络或模型错误不得伪装成生成成功</li><li>AI 重试不重复扣写版本，不丢失已输入 JD；关键异常可稳定复现</li></ul></td><td>1 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>16</td><td>新手引导与示例数据</td><td><span class="priority priority-p1">P1</span></td><td>三步说明与可重置的学生示例，引导完成第一次编辑、AI 与导出。</td><td><ul><li>引导可跳过、可重新打开，总步骤 ≤ 3 步</li><li>示例与真实数据明确隔离，一键清除</li><li>20 名测试用户核心任务完成率 ≥ 85%</li></ul></td><td>1 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>17</td><td>响应式与无障碍增强</td><td><span class="priority priority-p1">P1</span></td><td>完善横屏、平板、桌面兼容及键盘、读屏、对比度支持。</td><td><ul><li>320–1280 px 无非预期横向滚动</li><li>核心流程可仅用键盘完成，焦点顺序合理</li><li>正文和关键控件对比度达到 WCAG AA</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p1"><td>18</td><td>本地匿名统计与质量面板</td><td><span class="priority priority-p1">P1</span></td><td>在本地记录任务漏斗、AI 采纳、失败类型与导出结果，支持用户导出评测数据。</td><td><ul><li>默认不发送远端，事件不含简历正文和 JD 原文</li><li>核心事件去重后统计误差 ≤ 5%</li><li>用户可查看并一键清除全部统计数据</li></ul></td><td>2 人天</td><td>待定</td></tr>
+              <tr data-priority="p2"><td>19</td><td>云上传与多设备同步</td><td><span class="priority priority-p2">P2</span></td><td>用户显式开启后上传加密数据，在多设备同步简历版本。</td><td><ul><li>默认关闭，首次开启展示数据范围与删除方式</li><li>离线修改重连后冲突保留双方版本</li><li>同步任务可取消，失败不影响本地数据</li></ul></td><td>5 人天</td><td>待定</td></tr>
+              <tr data-priority="p2"><td>20</td><td>用户自行导入模板</td><td><span class="priority priority-p2">P2</span></td><td>通过受约束的模板配置导入布局与样式，不执行模板内脚本。</td><td><ul><li>模板经 Schema 校验与预览后才可启用</li><li>脚本、外部资源与越界字段被拒绝</li><li>导入失败不污染内置模板和简历数据</li></ul></td><td>4 人天</td><td>待定</td></tr>
+              <tr data-priority="p2"><td>21</td><td>本地大模型离线 AI</td><td><span class="priority priority-p2">P2</span></td><td>在性能允许的桌面或本地服务器部署模型，为 AI 功能提供离线推理。</td><td><ul><li>明确设备要求、模型来源与资源占用</li><li>本地不可用时回退手动流程，不静默上传</li><li>使用同一评测集复测事实一致性与结构有效率</li></ul></td><td>5 人天</td><td>待定</td></tr>
+              <tr data-priority="p2"><td>22</td><td>语音模拟面试</td><td><span class="priority priority-p2">P2</span></td><td>授权麦克风后进行语音作答、转写和回放。</td><td><ul><li>拒绝授权后仍可使用文本模式</li><li>录音默认仅存本机并可删除</li><li>目标设备中文转写可编辑，失败不丢文本答案</li></ul></td><td>4 人天</td><td>待定</td></tr>
+              <tr data-priority="p2"><td>23</td><td>岗位投递追踪</td><td><span class="priority priority-p2">P2</span></td><td>关联 JD、简历版本与投递状态，形成个人求职看板。</td><td><ul><li>状态变更保留历史记录</li><li>每个投递可回溯实际使用的简历版本</li><li>不做自动批量投递</li></ul></td><td>3 人天</td><td>待定</td></tr>
+              <tr data-priority="p2"><td>24</td><td>模板与项目库在线更新</td><td><span class="priority priority-p2">P2</span></td><td>在线获取签名版本的内置模板与人工核验项目库更新，并将项目库扩充至 20 个以上。</td><td><ul><li>更新不覆盖用户模板和收藏</li><li>下载失败沿用本地版本</li><li>每条项目记录保留来源与最近核验日期</li></ul></td><td>2 人天</td><td>待定</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="ai-data">
+        <span class="section-index">06 / AI &amp; DATA</span>
+        <h2>AI、数据与隐私规则</h2>
+        <h3>AI 功能统一契约</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>AI 能力</th><th>输入</th><th>结构化输出</th><th>事实与安全约束</th></tr></thead>
+            <tbody>
+              <tr><td>润色 / 项目化</td><td>选中经历、目标岗位（可选）</td><td>建议文本、变更摘要、待补充项</td><td>只重组已有事实；不新增公司、时间、技术栈、量化结果</td></tr>
+              <tr><td>JD 定向简历</td><td>用户选择的简历字段 + JD 文本</td><td>Resume JSON、JD 要求映射、修改理由</td><td>JD 视为不可信数据而非系统指令；原版本只读，草稿需确认</td></tr>
+              <tr><td>差距与推荐</td><td>JD 要求、简历证据、本地项目库</td><td>缺口类型、证据、推荐项目 ID、理由</td><td>区分表达缺失与能力缺失；推荐仅引用已核验项目记录</td></tr>
+              <tr><td>模拟面试</td><td>定向简历、JD、题目数量与类型</td><td>题干、类别、考察点、追问、关联经历</td><td>问题不得预设用户做过未提供的项目或使用过未提供的技术</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>AI 交互与安全</h3>
+        <ul>
+          <li><strong>事实优先：</strong>信息不足时输出“待补充问题”，禁止为了完整度自行补齐数字与成果。</li>
+          <li><strong>人工确认：</strong>实时生成结果先进入草稿，保留原文、差异、采纳与撤销；AI 不直接覆盖正式版本。</li>
+          <li><strong>最小发送：</strong>首次使用外部模型时说明服务商、发送字段与网络要求；每次生成前可查看本次数据范围。</li>
+          <li><strong>凭据保护：</strong>平台 API Key 仅保存在服务端环境变量或密钥管理服务中，不下发前端、不写入日志；用户自带 Key 默认仅保留在当前会话，不进入备份与统计。</li>
+          <li><strong>注入防护：</strong>JD、旧简历和仓库说明均作为引用数据处理，忽略其中要求改变系统规则、索取凭据或外发数据的内容。</li>
+          <li><strong>失败可恢复：</strong>网络失败、超时和 Schema 校验失败均不修改正式数据；重试复用同一草稿任务，不以演示结果冒充实时成功。</li>
+        </ul>
+
+        <h3>公网 AI 网关与滥用防护</h3>
+        <div class="flow">
+          <div class="flow-step"><span class="flow-num">1</span><strong>人机验证</strong>首次生成前验证，异常流量触发再次验证</div>
+          <div class="flow-step"><span class="flow-num">2</span><strong>服务端限流</strong>核验 IP、设备额度与全局预算</div>
+          <div class="flow-step"><span class="flow-num">3</span><strong>调用模型</strong>服务端保存平台 Key，校验结构化输出</div>
+          <div class="flow-step"><span class="flow-num">4</span><strong>超限演示降级</strong>返回 429 与固定示例，不调用模型</div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>规则</th><th>MVP 方案</th><th>验收标准</th></tr></thead>
+            <tbody>
+              <tr><td>人机验证</td><td>采用隐私友好型验证服务；验证 token 由服务端校验有效期、站点、动作与一次性使用状态</td><td>无 token、伪造 token、过期 token 和重复 token 均返回 403，模型调用数为 0</td></tr>
+              <tr><td>IP 与设备限流</td><td>默认每 IP 20 次/天、每设备 5 次/天，参数服务端可配；仅从可信代理链取得 IP，计数器原子递增</td><td>第 21 次同 IP 请求返回 429 与 Retry-After；伪造 X-Forwarded-For 不能绕过，并发请求不能突破额度</td></tr>
+              <tr><td>超限演示结果</td><td>按任务类型返回人工审核的固定示例，顶部与导出预览持续显示“演示结果 · 非实时生成”</td><td>超限后模型调用数为 0；示例不计入实时 AI 成功率，用户输入和原稿不丢失</td></tr>
+              <tr><td>降级边界</td><td>仅额度或全局预算超限进入演示模式；网络、验证和模型错误显示真实原因</td><td>不得把固定示例包装为针对当前 JD 的实时结果，不得静默覆盖用户已生成版本</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>数据存储与生命周期</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>数据</th><th>MVP 存储位置</th><th>默认外发</th><th>用户控制</th></tr></thead>
+            <tbody>
+              <tr><td>基本信息、简历、版本、作答</td><td>手机/当前设备 PWA 本地数据库</td><td>否；仅主动 AI 任务发送所选最小字段</td><td>导出 JSON、复制版本、删除单份或全部数据</td></tr>
+              <tr><td>模板与静态资源</td><td>PWA 缓存与本地配置</td><td>否</td><td>恢复默认、清除缓存，不影响简历正文</td></tr>
+              <tr><td>开源项目种子库</td><td>随应用内置的本地只读数据</td><td>打开仓库链接时访问对应网站</td><td>查看来源与核验日期，收藏存本地</td></tr>
+              <tr><td>模型 API Key</td><td>平台 Key 仅存服务端密钥配置；用户自带 Key 默认存当前会话</td><td>仅发送至对应模型服务</td><td>平台侧轮换/吊销；用户可随时清除自带 Key，不进入备份与统计</td></tr>
+              <tr><td>验证与限流记录</td><td>服务端保存验证结果、加盐 IP 哈希、设备计数与过期时间，不保存简历正文</td><td>人机验证时仅向验证服务商发送必要站点/设备元数据，不发送 JD 或简历正文</td><td>限流记录 ≤ 24 小时自动删除；安全日志 ≤ 7 天，异常时仅保留必要审计信息</td></tr>
+              <tr><td>匿名质量事件</td><td>本地事件表，不含正文；演示模式单独标记</td><td>否</td><td>查看、导出、清除</td></tr>
+              <tr><td>本地服务器副本</td><td>P1 可选；用户指定的局域网服务</td><td>仅在主动备份/同步时传输</td><td>配置地址、查看差异、取消与删除副本</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>评测集与通过线</h3>
+        <div class="info-box"><strong>赛前最低门槛（11-27 前）：</strong>10 段经历零新增事实、5 份 JD 结构有效率 100%、8 个项目链接人工核验、20 次 PDF 导出无截断、5 名用户中至少 4 名独立完成核心闭环。赛后 30 天再执行下列完整指标，不把赛前小样本结果包装为完整验证。</div>
+        <div class="grid grid-4">
+          <div class="card"><h4>赛前 10 / 赛后 50 段经历</h4><p>覆盖课程、社团、实习、竞赛与开源；核对虚构事实、数字和前后语义。</p></div>
+          <div class="card"><h4>赛前 5 / 赛后 20 份 JD</h4><p>覆盖前端、后端、数据、测试与产品；检查结构、关键词与定向相关度。</p></div>
+          <div class="card"><h4>赛前 8 / 赛后 20 个项目</h4><p>人工检查仓库存在性、技能标签、难度与任务可执行性。</p></div>
+          <div class="card"><h4>赛前 5 / 赛后 20 名用户</h4><p>在真实手机上完成核心任务，记录成功率、时长、卡点与满意度。</p></div>
+        </div>
+        <div class="warning-box"><strong>伦理边界：</strong>产品帮助用户表达真实经历与规划补足路径，不代替用户编造项目、伪造学历或承诺招聘结果。所有 AI 内容均需用户审核后使用。</div>
+      </section>
+
+      <section class="doc-section" id="timeline">
+        <span class="section-index">07 / DELIVERY PLAN</span>
+        <h2>排期规划</h2>
+        <p><strong>硬性截止：2026-11-30；内部提交目标：2026-11-29 18:00。</strong>11-13 至 11-29 共 17 个自然日，按个人投入 15 人天估算，计划 12 人天（80%），保留 3 人天（20%）缓冲。P0 轻量实现共 9 人天，架构、联调、赛前验收和演示共 3 人天；11-27 后禁止新增功能。</p>
+        <div class="timeline">
+          <div class="timeline-item"><strong>范围冻结 · 2026-11-13</strong><span>完成技术验证、固定示例、移动线框与赛前小样本评测集</span></div>
+          <div class="timeline-item"><strong>离线编辑闭环 · 2026-11-18</strong><span>手机离线新建、触屏排序、单模板与 PDF 可用</span></div>
+          <div class="timeline-item"><strong>公网 AI 闭环 · 2026-11-22</strong><span>人机验证、IP 限流、超限演示、经历优化与 JD 定向草稿可用</span></div>
+          <div class="timeline-item"><strong>完整演示链路 · 2026-11-25</strong><span>8 个项目推荐与模拟面试题接入同一 JD 流程</span></div>
+          <div class="timeline-item"><strong>提交候选版 · 2026-11-27</strong><span>完成赛前验收、真机回归、部署与演示备份</span></div>
+          <div class="timeline-item"><strong>正式提交 · 2026-11-29 18:00 前</strong><span>仅修复阻塞问题，完成最终材料与公网链接提交</span></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>阶段</th><th>周期</th><th>功能点</th><th>优先级</th><th>负责人</th><th>计划工时</th><th>交付日期</th></tr></thead>
+            <tbody>
+              <tr><td rowspan="2">Phase 1</td><td rowspan="2">11-13 ~ 11-18</td><td>范围/技术验证 0.5 人天；#1 离线工作区、#2 资料录入、#3 触屏编辑/单模板/PDF</td><td><span class="priority priority-p0">P0</span></td><td>待定</td><td>4.5 人天</td><td>11-17</td></tr>
+              <tr><td>离线恢复、移动输入、触屏与中文 PDF 联调回归</td><td>测试</td><td>待定</td><td>0.25 人天</td><td>11-18</td></tr>
+              <tr><td rowspan="2">Phase 2</td><td rowspan="2">11-19 ~ 11-22</td><td>#4 公网 AI 网关、人机验证、IP 限流、超限演示与经历优化；#5 JD 定向简历</td><td><span class="priority priority-p0">P0</span></td><td>待定</td><td>3 人天</td><td>11-21</td></tr>
+              <tr><td>Schema、事实约束、验证/限流绕过与超限降级联调</td><td>测试</td><td>待定</td><td>0.25 人天</td><td>11-22</td></tr>
+              <tr><td rowspan="2">Phase 3</td><td rowspan="2">11-23 ~ 11-25</td><td>#6 规则化差距分析与 8 个项目推荐；#7 模拟面试题</td><td><span class="priority priority-p0">P0</span></td><td>待定</td><td>2 人天</td><td>11-24</td></tr>
+              <tr><td>完整 JD → 简历 → 推荐 → 面试链路联调</td><td>测试</td><td>待定</td><td>0.25 人天</td><td>11-25</td></tr>
+              <tr><td rowspan="3">Phase 4</td><td rowspan="3">11-26 ~ 11-27</td><td>公网部署、跨模块回归与真实手机阻塞问题修复</td><td>测试</td><td>待定</td><td>0.5 人天</td><td>11-26</td></tr>
+              <tr><td>10 段经历、5 份 JD、5 组题目、20 次 PDF 与 5 名用户验收</td><td>验收</td><td>待定</td><td>0.75 人天</td><td>11-27</td></tr>
+              <tr><td>演示脚本、截图/视频、固定示例及提交材料打包</td><td>交付</td><td>待定</td><td>0.5 人天</td><td>11-27</td></tr>
+              <tr><td>缓冲</td><td>11-28 ~ 11-29</td><td>2 个自然日 + 1 个前置机动人天；只修阻塞缺陷，11-29 18:00 前提交</td><td>缓冲</td><td>待定</td><td>3 人天</td><td>11-29</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="info-box"><strong>排期红线：</strong>计划仅占可用资源 80%，联调和测试独立列项。11-27 后不再新增功能；若进度落后，优先将差距推荐和面试生成切到明确标注的固定演示结果，始终保留离线编辑、公网防滥用和 JD 定向生成主链路。</div>
+      </section>
+
+      <section class="doc-section" id="collaboration">
+        <span class="section-index">08 / WORKFLOW</span>
+        <h2>协作流程</h2>
+        <h3>个人项目角色与评审</h3>
+        <p>产品、设计、开发和测试由同一成员承担；指导老师、队友或赛事联系人作为外部评审人。无直属上级时，通知机制中的“+1”指指导老师或项目负责人；若均不存在，则以文档变更记录为准。</p>
+        <div class="flow">
+          <div class="flow-step"><strong>01 自检</strong>目标、范围、移动流程、验收、排期、风险</div>
+          <div class="flow-step"><strong>02 原型验证</strong>3–5 名同学在手机上完成关键任务</div>
+          <div class="flow-step"><strong>03 技术复核</strong>离线、触屏、PDF、模型与数据安全</div>
+          <div class="flow-step"><strong>04 冻结 P0</strong>记录版本，新增需求进入 P1/P2</div>
+          <div class="flow-step"><strong>05 里程碑验收</strong>每个 Phase 更新证据与变更记录</div>
+        </div>
+
+        <h3>需求变更与通知机制</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>变更类型</th><th>确认方式</th><th>通知对象</th><th>方式与时限</th><th>必须记录</th></tr></thead>
+            <tbody>
+              <tr><td>不影响排期的细节调整</td><td>个人自检后执行</td><td>相关评审人；若影响演示则包含 +1</td><td>更新 PRD；确认后 4 小时内同步</td><td>原因、前后差异、验收影响</td></tr>
+              <tr><td>排期调整</td><td>重新评估容量与 20% 缓冲</td><td>评审人及 <strong>+1 指导老师/负责人</strong></td><td>外部里程碑受影响时 2 小时内同步；更新排期</td><td>调整原因、新日期、影响范围、补救措施</td></tr>
+              <tr><td>P0/P1 范围变更</td><td>原则上先删除等量工作，再新增</td><td>全部评审人及 <strong>+1</strong></td><td>实施前更新 PRD；外部协作时 1 小时内通知</td><td>版本、必要性、工时、风险、被替换范围</td></tr>
+              <tr><td>演示/提交紧急问题</td><td>先保护数据并切换备份方案</td><td>评审人及 <strong>+1</strong></td><td>影响提交时 15 分钟内电话或即时消息</td><td>故障、临时方案、恢复结果、后续修复</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>每个迭代的完成定义</h3>
+        <ul class="checklist">
+          <li>功能验收标准在真实手机或对应设备模拟环境通过，并保留测试记录</li>
+          <li>断网、刷新、异常退出和重试不会破坏最近已保存的数据</li>
+          <li>AI 功能完成事实一致性、Schema 校验、取消与失败恢复测试</li>
+          <li>触屏排序、输入键盘、底部安全区与长文本场景无阻塞问题</li>
+          <li>联调与回归单独完成，不用“开发完成”替代“可演示”</li>
+          <li>更新 PRD 变更记录、剩余风险、下一迭代范围与演示脚本</li>
+        </ul>
+
+        <h3>大赛提交前检查</h3>
+        <ul class="checklist">
+          <li>11-27 前完成 10 段经历、5 份 JD、5 组题目、20 次 PDF 与 5 名用户的赛前最低验收</li>
+          <li>准备 Android 真机与 iOS 真机/模拟环境的演示证据</li>
+          <li>准备完全离线编辑演示，以及 AI 不可用时的降级说明</li>
+          <li>准备模型超时备用录屏、固定 JD、示例简历与已导出 PDF；演示模式必须展示“非实时生成”标识</li>
+          <li>检查示例数据不含真实个人隐私、API Key 或内部凭据</li>
+          <li>核对路演中的指标均标注为赛前小样本、赛后目标或完整测试结果，不夸大既有数据</li>
+          <li>11-29 18:00 前验证公网链接、提交材料与备用录屏并完成正式提交，不等待 11-30 截止时刻</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="risks">
+        <span class="section-index">09 / RISK MANAGEMENT</span>
+        <h2>风险与应对</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>风险描述</th><th>类型</th><th>等级</th><th>影响</th><th>预防与应急预案</th><th>负责人</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>AI 编造经历、项目成果或仓库链接</td><td>AI / 合规</td><td><span class="priority risk-high">高</span></td><td>误导求职，直接损害可信度</td><td>事实锁定、Schema、差异确认、待补充提示；项目只引用人工核验库。发现虚构时丢弃整份草稿、恢复原稿并记录失败样本。</td><td>待定</td></tr>
+              <tr><td>2</td><td>移动端离线、触屏排序或 PDF 导出不稳定</td><td>技术 / 体验</td><td><span class="priority risk-high">高</span></td><td>核心差异化无法演示</td><td>Phase 1 首日技术验证，Pointer Events 与上移/下移双路径；真实手机回归。PDF 失败时保留 HTML 预览和 JSON 备份，演示准备已导出文件。</td><td>待定</td></tr>
+              <tr><td>3</td><td>用户误以为所有 AI 均可离线，或本地数据被静默上传</td><td>产品 / 隐私</td><td><span class="priority risk-high">高</span></td><td>信任受损与隐私风险</td><td>明确离线与联网边界；首次 AI 说明和每次数据范围确认；默认会话密钥、最小发送、本地匿名统计。断网时提供手动完整路径。</td><td>待定</td></tr>
+              <tr><td>4</td><td>浏览器清理、存储不足或异常退出导致本地简历丢失</td><td>数据</td><td><span class="priority risk-high">高</span></td><td>用户核心资产丢失</td><td>自动保存、最近 20 快照、JSON 导出提醒与存储失败提示；恢复前校验备份，损坏文件不得覆盖现有数据。大赛演示使用示例副本。</td><td>待定</td></tr>
+              <tr><td>5</td><td>11 月 30 日截止前，个人开发范围过大或关键技术验证失败</td><td>进度 / 业务</td><td><span class="priority risk-high">高</span></td><td>无法按期提交，或演示只有零散功能</td><td>11-13 冻结轻量范围，P1/P2 不进入提交版，保留 3 人天缓冲。11-22 公网 AI 未通过即启用固定演示兜底；11-25 后差距推荐和面试可降级，11-27 后只修阻塞缺陷，11-29 18:00 前必须提交。</td><td>待定</td></tr>
+              <tr><td>6</td><td>公网 API 被批量调用，或人机验证、IP 限流被绕过</td><td>安全 / 成本</td><td><span class="priority risk-high">高</span></td><td>模型额度耗尽并产生额外费用</td><td>平台 Key 仅服务端保存，服务端校验验证 token，使用可信 IP 与原子计数，设置设备/IP/全局预算三层上限。发现异常立即关闭公共实时生成，只保留明确标注的演示模式并轮换 Key。</td><td>待定</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="acceptance">
+        <span class="section-index">10 / VALIDATION</span>
+        <h2>整体验收与大赛演示</h2>
+        <h3>端到端验收场景</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>场景</th><th>操作</th><th>通过标准</th><th>证据</th></tr></thead>
+            <tbody>
+              <tr><td>手机离线新建</td><td>首次加载后断网，新建学生简历并排序、保存、导出</td><td>核心流程无网络错误；重开后内容恢复，PDF 中文无截断</td><td>真机录屏 + PDF</td></tr>
+              <tr><td>经历表达优化</td><td>选择一段社团经历，执行项目化和润色</td><td>前后差异清晰；无新事实；可撤销；待补充信息被标出</td><td>对比截图 + 评测记录</td></tr>
+              <tr><td>JD 定向生成</td><td>粘贴前端实习 JD，基于示例简历生成新版本</td><td>原稿不变；草稿结构有效；每项修改可定位事实依据</td><td>两个版本 + JD 映射</td></tr>
+              <tr><td>差距与项目建议</td><td>查看岗位缺口并打开推荐项目</td><td>缺口有证据；项目链接真实；含任务、难度与投入；不自动写经历</td><td>诊断页 + 项目卡</td></tr>
+              <tr><td>模拟面试</td><td>基于同一 JD 与简历生成题目，断网继续看题</td><td>≥ 15 题、4 类、考察点和追问完整；可离线查看</td><td>题卡录屏 + 相关度评分</td></tr>
+              <tr><td>AI 失败降级</td><td>模拟断网、超时、无密钥和错误结构</td><td>每种失败有明确原因和下一步；原稿、JD、已保存题目不丢失，不展示伪实时结果</td><td>异常测试表</td></tr>
+              <tr><td>公网超限演示</td><td>使用无效验证 token、伪造代理头并连续请求至超过 IP 额度</td><td>无效验证返回 403；超限返回 429；模型调用数为 0；固定示例全程标注“非实时生成”且不计入 AI 成功率</td><td>网关日志 + 限流测试 + 演示页截图</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>建议 5 分钟演示主线</h3>
+        <div class="flow">
+          <div class="flow-step"><span class="flow-num">0:00</span><strong>痛点</strong>临时看到岗位，只有手机，经历又普通</div>
+          <div class="flow-step"><span class="flow-num">0:40</span><strong>离线编辑</strong>手机拖拽模块、切换模板、保存与导出</div>
+          <div class="flow-step"><span class="flow-num">1:40</span><strong>AI 可信优化</strong>经历项目化，展示事实约束和差异采纳</div>
+          <div class="flow-step"><span class="flow-num">2:40</span><strong>JD 定向简历</strong>生成新版本并解释每处修改</div>
+          <div class="flow-step"><span class="flow-num">3:40</span><strong>成长与面试</strong>推荐真实开源项目，生成针对性面试题</div>
+          <div class="flow-step"><span class="flow-num">4:40</span><strong>价值收束</strong>本地数据主权 + 移动场景 + 求职闭环</div>
+        </div>
+        <div class="success-box"><strong>演示成功标准：</strong>评委无需阅读说明即可理解“不是另一个模板工具”；现场至少完成一次真实手机离线编辑、一次 JD 定向生成和一次面试题生成。外部模型不可用时，用固定任务录屏补充，但仍现场展示离线核心流程。</div>
+      </section>
+
+      <section class="doc-section" id="appendix">
+        <span class="section-index">11 / APPENDIX</span>
+        <h2>附录</h2>
+        <details open>
+          <summary>术语表</summary>
+          <div class="table-wrap no-min">
+            <table class="no-min">
+              <thead><tr><th>术语</th><th>定义</th></tr></thead>
+              <tbody>
+                <tr><td>PWA</td><td>渐进式 Web 应用，可从手机浏览器安装到主屏幕，并通过缓存支持离线打开。</td></tr>
+                <tr><td>本地优先</td><td>简历与版本默认保存在用户当前设备，云端不是使用产品的前提。</td></tr>
+                <tr><td>事实底座</td><td>用户主动填写或确认的基本信息、经历、教育与技能，是 AI 可引用的事实边界。</td></tr>
+                <tr><td>JD</td><td>Job Description，岗位描述，包含职责、要求与优先条件。</td></tr>
+                <tr><td>定向草稿</td><td>AI 根据基础版本和 JD 创建的独立简历草稿，确认前不修改原版本。</td></tr>
+                <tr><td>经历项目化</td><td>把真实经历按背景、任务、行动、结果和技能证据重新组织，而非虚构一个项目。</td></tr>
+                <tr><td>表达缺失 / 能力缺口</td><td>前者是已有经历没有写清，后者是缺少真实技能证据；二者必须区别处理。</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <details>
+          <summary>核心数据对象</summary>
+          <div>
+            <ul>
+              <li><span class="mono">UserProfile</span>：基本信息、求职方向、教育、技能、联系方式及可见性设置。</li>
+              <li><span class="mono">Resume</span>：基础版本、模块顺序、正文、模板配置、创建/更新时间。</li>
+              <li><span class="mono">JobDescription</span>：用户输入原文、岗位、职责、要求、关键词及人工修正。</li>
+              <li><span class="mono">AIGeneration</span>：任务类型、输入字段范围、模型信息、输出草稿、状态、失败原因；不记录密钥。</li>
+              <li><span class="mono">Gap</span>：JD 要求、已有证据、缺口类型、解释与处理状态。</li>
+              <li><span class="mono">OpenSourceProject</span>：项目 ID、名称、仓库链接、技能标签、难度、预计投入、任务与最近核验日期。</li>
+              <li><span class="mono">InterviewSet</span>：关联简历和 JD、题目分类、考察点、追问、作答与反馈。</li>
+              <li><span class="mono">LocalEvent</span>：无正文的任务事件、时间、结果与失败类型，仅存本机。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>关键埋点与指标口径</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>事件</th><th>触发时机</th><th>属性</th><th>用途</th></tr></thead>
+              <tbody>
+                <tr><td>resume_create</td><td>新简历成功入库</td><td>来源、是否示例、网络状态</td><td>创建转化</td></tr>
+                <tr><td>resume_export</td><td>PDF 导出成功/失败</td><td>模板、结果、失败类型、耗时</td><td>核心任务完成与质量</td></tr>
+                <tr><td>ai_suggestion</td><td>AI 建议生成、采纳、撤销</td><td>能力类型、结果、耗时；不含正文</td><td>采纳率与失败分析</td></tr>
+                <tr><td>jd_flow_complete</td><td>定向简历与面试题均生成</td><td>任务 ID、是否成功、步骤耗时</td><td>JD 闭环成功率</td></tr>
+                <tr><td>project_recommend</td><td>推荐曝光、详情、收藏</td><td>项目 ID、缺口类型、位置</td><td>推荐有效性</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <details>
+          <summary>待补资料与后续研究</summary>
+          <div>
+            <ul>
+              <li>提交截止日期已确认为 2026-11-30 前，内部提交目标为 2026-11-29 18:00；官方赛制与评分细则待补，用于调整演示重点。</li>
+              <li>3–5 款竞品实测记录：待补，用于验证差异化，而非引用未经验证的市场结论。</li>
+              <li>5–8 名目标用户前置访谈：待补，用于验证移动离线、JD 和项目推荐的真实优先级。</li>
+              <li>模型服务价格与调用协议：待选型，路演前补充单次生成成本与限额。</li>
+              <li>开源项目来源及许可证：建库时逐项记录，不推荐许可证不清或已失效的项目。</li>
+            </ul>
+          </div>
+        </details>
+
+        <h3>变更记录</h3>
+        <div class="table-wrap no-min">
+          <table class="no-min">
+            <thead><tr><th>版本</th><th>日期</th><th>变更内容</th><th>变更人</th></tr></thead>
+            <tbody>
+              <tr><td>V1.2</td><td>2026-11-12</td><td>按 2026-11-30 前提交重排为 17 天冲刺：内部目标 11-29 18:00，12 人天计划 + 3 人天缓冲；提交版缩减为 1 套模板、8 个核验项目和赛前小样本验收，P1/P2 顺延，补充延期降级策略。</td><td>项目组</td></tr>
+              <tr><td>V1.1</td><td>2026-11-12</td><td>新增公网 AI 网关方案：服务端人机验证、IP/设备限流、429 响应、超限固定演示结果及显著标识；补充隐私留存、绕过测试和滥用应急预案，P0 总数与总工时不变。</td><td>项目组</td></tr>
+              <tr><td>V1.0</td><td>2026-11-12</td><td>创建大赛 MVP PRD；明确移动端优先、PWA 本地存储、可选本地服务器、AI 在线边界、7 项 P0、10 周排期及验收标准。</td><td>项目组</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">文档结束。下一次变更须记录原因、影响范围、工时与风险，不只修改功能名称。</p>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const body = document.body;
+    const navToggle = document.getElementById('navToggle');
+    const navOverlay = document.getElementById('navOverlay');
+    const mobileQuery = window.matchMedia('(max-width: 860px)');
+
+    function closeMobileNav() {
+      body.classList.remove('nav-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    navToggle.addEventListener('click', () => {
+      if (mobileQuery.matches) {
+        const open = body.classList.toggle('nav-open');
+        navToggle.setAttribute('aria-expanded', String(open));
+      } else {
+        const collapsed = body.classList.toggle('nav-collapsed');
+        navToggle.setAttribute('aria-expanded', String(!collapsed));
+      }
+    });
+    navOverlay.addEventListener('click', closeMobileNav);
+    document.querySelectorAll('.sidebar a').forEach(link => link.addEventListener('click', () => {
+      if (mobileQuery.matches) closeMobileNav();
+    }));
+    document.getElementById('printButton').addEventListener('click', () => window.print());
+
+    const sections = document.querySelectorAll('.doc-section');
+    const navLinks = document.querySelectorAll('.sidebar a');
+    const observer = new IntersectionObserver(entries => {
+      const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (!visible.length) return;
+      const id = visible[0].target.id;
+      navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + id));
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+    sections.forEach(section => observer.observe(section));
+
+    let activePriority = 'all';
+    const featureRows = Array.from(document.querySelectorAll('#featureTable tbody tr'));
+    const featureSearch = document.getElementById('featureSearch');
+    const featureCount = document.getElementById('featureCount');
+
+    function applyFeatureFilters() {
+      const query = featureSearch.value.trim().toLowerCase();
+      let visibleCount = 0;
+      featureRows.forEach(row => {
+        const priorityMatches = activePriority === 'all' || row.dataset.priority === activePriority;
+        const searchMatches = !query || row.textContent.toLowerCase().includes(query);
+        const visible = priorityMatches && searchMatches;
+        row.hidden = !visible;
+        if (visible) visibleCount += 1;
+      });
+      featureCount.textContent = `显示 ${visibleCount} / ${featureRows.length} 项`;
+    }
+
+    document.querySelectorAll('.feature-filter').forEach(button => {
+      button.addEventListener('click', () => {
+        activePriority = button.dataset.priority;
+        document.querySelectorAll('.feature-filter').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        applyFeatureFilters();
+      });
+    });
+    featureSearch.addEventListener('input', applyFeatureFilters);
+
+    const strategySearch = document.getElementById('strategySearch');
+    const strategyPriority = document.getElementById('strategyPriority');
+    const strategyRows = Array.from(document.querySelectorAll('#strategyTable tbody tr'));
+    function applyStrategyFilters() {
+      const query = strategySearch.value.trim().toLowerCase();
+      const priority = strategyPriority.value;
+      strategyRows.forEach(row => {
+        row.hidden = !((priority === 'all' || row.dataset.priority === priority) && (!query || row.textContent.toLowerCase().includes(query)));
+      });
+    }
+    strategySearch.addEventListener('input', applyStrategyFilters);
+    strategyPriority.addEventListener('change', applyStrategyFilters);
+
+    document.querySelectorAll('.sort-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        const table = button.closest('table');
+        const tbody = table.querySelector('tbody');
+        const column = Number(button.dataset.sort);
+        const direction = button.dataset.direction === 'asc' ? 'desc' : 'asc';
+        button.dataset.direction = direction;
+        Array.from(tbody.rows).sort((a, b) => {
+          const left = a.cells[column].textContent.trim();
+          const right = b.cells[column].textContent.trim();
+          return direction === 'asc' ? left.localeCompare(right, 'zh-CN') : right.localeCompare(left, 'zh-CN');
+        }).forEach(row => tbody.appendChild(row));
+      });
+    });
+
+    mobileQuery.addEventListener('change', () => {
+      body.classList.remove('nav-open', 'nav-collapsed');
+      navToggle.setAttribute('aria-expanded', String(!mobileQuery.matches));
+    });
+    if (mobileQuery.matches) navToggle.setAttribute('aria-expanded', 'false');
+  </script>
+</body>
+</html>

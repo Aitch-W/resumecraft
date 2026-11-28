@@ -1,0 +1,4692 @@
+{
+ "1": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.6,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价/Profile",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 272.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "2": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价/Profile",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 272.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "李思远",
+    "geom": "rect",
+    "fill": null,
+    "x": 19.7,
+    "y": 34.3,
+    "w": 163.7,
+    "h": 67.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 50,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "3": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价/Profile",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 272.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "林语嫣/YuyanLin",
+    "geom": "rect",
+    "fill": null,
+    "x": 173.0,
+    "y": 46.3,
+    "w": 239.5,
+    "h": 32.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "4": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价/Profile",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 272.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "周子涵",
+    "geom": "rect",
+    "fill": null,
+    "x": 173.0,
+    "y": 34.3,
+    "w": 163.7,
+    "h": 67.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 50,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "5": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 245.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "顾欣然/XinranGu",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.6,
+    "y": 51.8,
+    "w": 353.8,
+    "h": 34.3,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 30,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 30,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 30,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "6": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 245.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "Yuxuan Chen",
+    "geom": "rect",
+    "fill": null,
+    "x": 19.7,
+    "y": 42.2,
+    "w": 342.0,
+    "h": 67.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 50,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 50,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 50,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "7": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 245.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "8": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 245.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "Ziang Lu",
+    "geom": "rect",
+    "fill": null,
+    "x": 172.1,
+    "y": 42.2,
+    "w": 229.0,
+    "h": 67.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 50,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 50,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 50,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "9": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "10": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "11": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 219.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 317.2,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "我的荣誉",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 622.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 701.2,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "林芷柔/财务分析",
+    "geom": "rect",
+    "fill": null,
+    "x": 167.1,
+    "y": 46.4,
+    "w": 399.7,
+    "h": 32.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "12": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 219.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 317.2,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "我的荣誉",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 622.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 701.2,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "周逸晨/预算管理",
+    "geom": "rect",
+    "fill": null,
+    "x": 167.1,
+    "y": 46.4,
+    "w": 399.7,
+    "h": 32.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "13": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "14": {
+  "sections": [
+   {
+    "text": "教育背景/Education",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 169.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 719.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 10,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "许浩然/商务拓展",
+    "geom": "rect",
+    "fill": null,
+    "x": 19.7,
+    "y": 36.7,
+    "w": 238.0,
+    "h": 61.8,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 45,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "15": {
+  "sections": [
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 217.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能",
+    "geom": "rect",
+    "fill": null,
+    "x": 359.2,
+    "y": 394.7,
+    "w": 94.7,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 359.2,
+    "y": 566.7,
+    "w": 94.7,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "16": {
+  "sections": [
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 217.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能",
+    "geom": "rect",
+    "fill": null,
+    "x": 359.2,
+    "y": 394.7,
+    "w": 94.7,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 359.2,
+    "y": 566.7,
+    "w": 94.7,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "17": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 337.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 539.7,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "Yuan Lin",
+    "geom": "rect",
+    "fill": null,
+    "x": 19.7,
+    "y": 30.4,
+    "w": 203.7,
+    "h": 60.6,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 44,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 44,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 44,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "18": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 337.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 539.7,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "程子昂",
+    "geom": "rect",
+    "fill": null,
+    "x": 19.7,
+    "y": 30.4,
+    "w": 139.9,
+    "h": 58.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 42,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "19": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 337.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 539.7,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 742.0,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "Nianan Su",
+    "geom": "rect",
+    "fill": null,
+    "x": 172.8,
+    "y": 30.4,
+    "w": 303.7,
+    "h": 60.6,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 44,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 44,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 44,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "20": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 337.4,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 539.7,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 742.0,
+    "w": 132.7,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "沈知行",
+    "geom": "rect",
+    "fill": null,
+    "x": 172.8,
+    "y": 30.4,
+    "w": 139.9,
+    "h": 58.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 42,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "21": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 168.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 265.0,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 361.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 494.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 627.3,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "我的技能",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 724.0,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "许清辞/QingciXu",
+    "geom": "rect",
+    "fill": null,
+    "x": 166.8,
+    "y": 38.6,
+    "w": 223.4,
+    "h": 32.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "22": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 168.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 265.0,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 361.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 494.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 627.3,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "我的技能",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 724.0,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "陆时安/ShianLu",
+    "geom": "rect",
+    "fill": null,
+    "x": 166.8,
+    "y": 38.6,
+    "w": 223.4,
+    "h": 32.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "23": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 168.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 361.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 494.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 627.3,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "我的技能",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 724.0,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "24": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 168.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 361.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 494.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 627.3,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "我的技能",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 724.0,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "25": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 217.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.6,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 422.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 525.7,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "林清怡",
+    "geom": "rect",
+    "fill": null,
+    "x": 195.4,
+    "y": 46.1,
+    "w": 81.6,
+    "h": 30.3,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   },
+   {
+    "text": "QingyiLin",
+    "geom": "rect",
+    "fill": null,
+    "x": 195.4,
+    "y": 77.0,
+    "w": 110.0,
+    "h": 24.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "26": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 217.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.6,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 422.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 525.7,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "沈子骞",
+    "geom": "rect",
+    "fill": null,
+    "x": 195.4,
+    "y": 46.1,
+    "w": 81.6,
+    "h": 30.3,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   },
+   {
+    "text": "ZiqianShen",
+    "geom": "rect",
+    "fill": null,
+    "x": 195.4,
+    "y": 77.0,
+    "w": 110.0,
+    "h": 24.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "27": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 217.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.6,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 422.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 525.7,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "温书瑶",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 46.1,
+    "w": 81.6,
+    "h": 30.3,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   },
+   {
+    "text": "ShuyaoWen",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 77.1,
+    "w": 132.7,
+    "h": 24.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "28": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 217.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.6,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 422.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 525.7,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "蒋云舟",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 46.1,
+    "w": 81.6,
+    "h": 30.3,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   },
+   {
+    "text": "YunzhouJiang",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 77.1,
+    "w": 133.0,
+    "h": 24.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "29": {
+  "sections": [
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 619.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 282.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "30": {
+  "sections": [
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 619.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 282.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "31": {
+  "sections": [
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 619.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 282.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "傅清禾/QingheFu",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 43.5,
+    "w": 315.4,
+    "h": 33.7,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "32": {
+  "sections": [
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 282.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "荣誉与奖项",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 619.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "33": {
+  "sections": [
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 276.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "白晓露",
+    "geom": "rect",
+    "fill": null,
+    "x": 212.5,
+    "y": 34.2,
+    "w": 124.7,
+    "h": 42.4,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 35,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   },
+   {
+    "text": "XiaoluBai",
+    "geom": "rect",
+    "fill": null,
+    "x": 212.5,
+    "y": 73.8,
+    "w": 315.4,
+    "h": 24.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "34": {
+  "sections": [
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.1,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 276.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "陆杭之",
+    "geom": "rect",
+    "fill": null,
+    "x": 212.5,
+    "y": 34.2,
+    "w": 124.7,
+    "h": 42.4,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 35,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   },
+   {
+    "text": "HangzhiLu",
+    "geom": "rect",
+    "fill": null,
+    "x": 212.5,
+    "y": 73.8,
+    "w": 315.4,
+    "h": 24.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "35": {
+  "sections": [
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 716.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 316.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "沈清澜",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 52.8,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "36": {
+  "sections": [
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 716.5,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 316.6,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "陆景行",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 52.8,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "37": {
+  "sections": [
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.2,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 244.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "顾清瑶",
+    "geom": "rect",
+    "fill": null,
+    "x": 200.8,
+    "y": 52.8,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "38": {
+  "sections": [
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.2,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 244.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "江砚舟",
+    "geom": "rect",
+    "fill": null,
+    "x": 200.8,
+    "y": 52.8,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "39": {
+  "sections": [
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.1,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 174.8,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 262.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "温若溪",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 37.3,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "40": {
+  "sections": [
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.1,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 174.8,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 262.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "沈书白",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 37.3,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "41": {
+  "sections": [
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.1,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 174.8,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 262.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "季云舒/YunshuJi",
+    "geom": "rect",
+    "fill": null,
+    "x": 200.8,
+    "y": 37.3,
+    "w": 345.9,
+    "h": 48.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 40,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 20,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "42": {
+  "sections": [
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 734.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "工作经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 350.1,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 174.8,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "自我评价",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 262.4,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "43": {
+  "sections": [
+   {
+    "text": "项目经历/Projects",
+    "geom": "rect",
+    "fill": null,
+    "x": 218.1,
+    "y": 479.1,
+    "w": 280.1,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 303.8,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "获奖经历/Awards",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 663.2,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "44": {
+  "sections": [
+   {
+    "text": "项目经历/Projects",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.7,
+    "y": 479.1,
+    "w": 280.1,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 431.8,
+    "y": 303.8,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "获奖经历/Awards",
+    "geom": "rect",
+    "fill": null,
+    "x": 431.8,
+    "y": 663.2,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "顾言之/YanzhiGu",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 29.3,
+    "w": 306.2,
+    "h": 32.9,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 25,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 25,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "45": {
+  "sections": [
+   {
+    "text": "技能/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 357.5,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "获奖经历/Awards",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 699.6,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "46": {
+  "sections": [
+   {
+    "text": "技能/Skills",
+    "geom": "rect",
+    "fill": null,
+    "x": 431.9,
+    "y": 357.5,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "获奖经历/Awards",
+    "geom": "rect",
+    "fill": null,
+    "x": 431.9,
+    "y": 699.6,
+    "w": 155.4,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     },
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "47": {
+  "sections": [
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 221.3,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 429.5,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 641.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 733.0,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "48": {
+  "sections": [
+   {
+    "text": "实习经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 221.3,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 171.9,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "项目经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 429.5,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园经历",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 641.4,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "技能与证书",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 733.0,
+    "w": 87.3,
+    "h": 14.5,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 12,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "49": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 145.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园活动和社会实践",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 718.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "顾晚晴",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.9,
+    "y": 35.1,
+    "w": 138.2,
+    "h": 34.8,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 32,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ },
+ "50": {
+  "sections": [
+   {
+    "text": "教育背景",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 145.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   },
+   {
+    "text": "校园活动和社会实践",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.8,
+    "y": 718.7,
+    "w": 189.5,
+    "h": 20.2,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 15,
+      "b": "1",
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ],
+    "bg": []
+   }
+  ],
+  "names": [
+   {
+    "text": "江时安",
+    "geom": "rect",
+    "fill": null,
+    "x": 28.9,
+    "y": 35.1,
+    "w": 138.2,
+    "h": 34.8,
+    "ln": null,
+    "runs": [
+     {
+      "sz": 32,
+      "ea": "Alibaba PuHuiTi",
+      "latin": "Alibaba PuHuiTi"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "pics": [],
+  "fonts": [
+   "Alibaba PuHuiTi"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+  "results": [
+    {
+      "label": "old-switch",
+      "data": {
+        "htmlClass": " no-aspect-ratio",
+        "thumbs": [
+          {
+            "w": 196,
+            "h": 277,
+            "innerH": 277,
+            "page": true
+          },
+          {
+            "w": 196,
+            "h": 277,
+            "innerH": 277,
+            "page": true
+          },
+          {
+            "w": 196,
+            "h": 277,
+            "innerH": 277,
+            "page": true
+          },
+          {
+            "w": 196,
+            "h": 277,
+            "innerH": 277,
+            "page": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "old-discover",
+      "data": [
+        {
+          "w": 214,
+          "h": 293,
+          "page": true
+        },
+        {
+          "w": 214,
+          "h": 293,
+          "page": true
+        },
+        {
+          "w": 214,
+          "h": 293,
+          "page": true
+        },
+        {
+          "w": 214,
+          "h": 293,
+          "page": true
+        }
+      ]
+    },
+    {
+      "label": "old-create",
+      "data": [
+        {
+          "w": 196,
+          "h": 277,
+          "page": true
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true
+        },
+        {
+          "w": 196,
+          "h": 277,
+          "page": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "results": [
+    {
+      "label": "home-avatar",
+      "data": {
+        "src": "data:image/jpeg;base64",
+        "cam": true
+      }
+    },
+    {
+      "label": "home-thumb-photos",
+      "data": {
+        "count": 3
+      }
+    },
+    {
+      "label": "feat-card-borders",
+      "data": [
+        {
+          "w": "0px",
+          "style": "none",
+          "color": "rgb(241, 246, 238)"
+        },
+        {
+          "w": "0px",
+          "style": "none",
+          "color": "rgb(241, 246, 238)"
+        }
+      ]
+    },
+    {
+      "label": "profile-avatar",
+      "data": {
+        "img": true,
+        "cam": true
+      }
+    },
+    {
+      "label": "profile-form-photo",
+      "data": {
+        "pickerImg": true
+      }
+    },
+    {
+      "label": "create-reuse-avatar",
+      "data": {
+        "img": true
+      }
+    },
+    {
+      "label": "editor-fallback-photo",
+      "data": {
+        "monogramImg": true
+      }
+    },
+    {
+      "label": "editor-photo-sheet",
+      "data": {
+        "meta": "复用个人头像"
+      }
+    },
+    {
+      "label": "avatar-bridge",
+      "data": {
+        "previewImg": 2
+      }
+    },
+    {
+      "label": "editor-profile-merge",
+      "data": {
+        "resumePhotoStripped": true,
+        "globalKept": true,
+        "monogramStill": true
+      }
+    },
+    {
+      "label": "share-url",
+      "data": {
+        "ok": true,
+        "length": 21990
+      }
+    },
+    {
+      "label": "share-photo",
+      "data": {
+        "monogramImg": true
+      }
+    },
+    {
+      "label": "editor-override",
+      "data": {
+        "stored": true,
+        "meta": "本简历专用照片"
+      }
+    },
+    {
+      "label": "editor-override-removed",
+      "data": {
+        "stored": false,
+        "monogramStill": true
+      }
+    },
+    {
+      "label": "console-errors",
+      "data": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+:root {
+  /* Sites Nudge contract; defaults preserve the original ResumeCraft look. */
+  --site-bg: #e8ece7;
+  --site-fg: #19352d;
+  --site-accent: #245b4b;
+  --site-on-accent: #ffffff;
+  --site-surface: #f7f8f4;
+  --site-muted: #5f6f66;
+  --site-border: #dfe5de;
+  --site-font: "Alibaba PuHuiTi", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --site-radius: 12px;
+  --site-space: 1;
+  --site-type: 1;
+  --site-motion: 1;
+  font-family: var(--site-font);
+  color: var(--site-fg);
+  background: var(--site-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html, body, #root { margin: 0; min-width: 320px; min-height: 100%; }
+html { background: var(--site-bg); }
+body { min-height: 100vh; min-height: 100dvh; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { color: inherit; }
+a { color: inherit; text-decoration: none; }
+button:focus-visible, a:focus-visible, [role="button"]:focus-visible { outline: 3px solid #8fb7ff; outline-offset: 3px; }
+::selection { background: #d8f59c; color: #173f35; }

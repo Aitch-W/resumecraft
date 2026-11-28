@@ -1,0 +1,110 @@
+[
+  {
+    "label": "polyfills",
+    "data": {
+      "strippedCount": 17,
+      "randomUUID": "function",
+      "randomUUIDWorks": true,
+      "arrayAt": "function",
+      "atWorks": true,
+      "replaceAll": "function",
+      "replaceAllWorks": true,
+      "resizeObserver": "function",
+      "intersectionObserver": "function",
+      "fromEntries": "function",
+      "flat": "function",
+      "promiseFinally": "function",
+      "queueMicrotask": "function",
+      "noAspectRatioClass": true
+    }
+  },
+  {
+    "label": "home-layout",
+    "data": {
+      "pages": [
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        },
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        },
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        },
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        }
+      ],
+      "thumbs": [
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        },
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        },
+        {
+          "w": 194,
+          "h": 274,
+          "r": 1.414
+        }
+      ],
+      "cards": 3
+    }
+  },
+  {
+    "label": "editor-layout",
+    "data": {
+      "w": 456,
+      "h": 645,
+      "ratio": 1.414,
+      "modules": 4
+    }
+  },
+  {
+    "label": "create-click",
+    "data": {
+      "label": "使用此模板"
+    }
+  },
+  {
+    "label": "after-create",
+    "data": {
+      "hash": "#/create",
+      "resumes": 3
+    }
+  },
+  {
+    "label": "feat-heights",
+    "data": [
+      158,
+      158
+    ]
+  },
+  {
+    "label": "discover-thumb-heights",
+    "data": [
+      269,
+      269,
+      269,
+      269,
+      269,
+      269
+    ]
+  },
+  {
+    "label": "console-errors",
+    "data": []
+  }
+]

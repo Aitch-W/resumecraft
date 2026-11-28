@@ -1,0 +1,21 @@
+{
+  "chips": [
+    "全部",
+    "经典单栏",
+    "居中标题",
+    "横幅头部",
+    "双栏侧边"
+  ],
+  "total": "50 款",
+  "sideCount": "8 款",
+  "sideCountLt": true,
+  "backCount": "50 款",
+  "sideNamesSample": [],
+  "namesSample": [
+    "模板 001",
+    "模板 002",
+    "模板 003",
+    "模板 004"
+  ],
+  "errors": []
+}
